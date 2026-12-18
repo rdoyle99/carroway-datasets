@@ -1,0 +1,12 @@
+trait,trait_label,value,first_emails,share_of_first_emails_pct,human_replies,human_reply_rate_pct,interested_replies,interested_rate_pct,sending_workspaces,largest_sender_share_pct,first_emails_without_largest_sender,interested_replies_without_largest_sender,interested_rate_without_largest_sender_pct,human_reply_rate_without_largest_sender_pct,shown
+stat_or_percent,a statistic (a percent or an Nx figure),no,920253,78.2,6653,0.723,2000,0.217,58,15.7,775553,1414,0.182,0.656,yes
+stat_or_percent,a statistic (a percent or an Nx figure),yes,257117,21.8,1683,0.655,418,0.163,57,19.1,208074,215,0.103,0.563,yes
+you_vs_we,you words against I/we words,more I/we,538231,45.7,4058,0.754,1238,0.23,58,13.8,463693,923,0.199,0.699,yes
+you_vs_we,you words against I/we words,more you,427834,36.3,2786,0.651,737,0.172,58,18.6,348379,446,0.128,0.572,yes
+you_vs_we,you words against I/we words,even,211305,17.9,1492,0.706,443,0.21,58,18.8,171555,260,0.152,0.596,yes
+customer_story,a customer reference,no,1018829,86.5,7189,0.706,2104,0.207,58,15.8,858018,1437,0.167,0.634,yes
+customer_story,a customer reference,yes,158541,13.5,1147,0.723,314,0.198,56,20.8,125609,192,0.153,0.651,yes
+hedge_words,a hedge word,no,836196,71.0,5865,0.701,1779,0.213,58,19.4,673919,1098,0.163,0.609,yes
+hedge_words,a hedge word,yes,341174,29.0,2471,0.724,639,0.187,58,9.2,309708,531,0.171,0.695,yes
+ps,a P.S. line,no,1095901,93.1,7608,0.694,2187,0.2,58,16.9,910462,1459,0.16,0.625,yes
+ps,a P.S. line,yes,81469,6.9,728,0.894,231,0.284,41,32.1,73165,170,0.232,0.772,yes

@@ -1,0 +1,10 @@
+measure,medicare_file_aug_2026,aamc_2024,note,aamc_source
+physicians or clinicians counted,703381,1032365,Medicare file: clinicians with an MD or DO credential; AAMC: active physicians,https://www.aamc.org/data-reports/data/2025-key-findings
+direct patient care physicians,,866460,AAMC only; the Medicare file has no equivalent measure,https://www.aamc.org/data-reports/data/2025-key-findings
+orthopedic surgeons with no hand surgery line (clinicians),23369,,Medicare file only,
+women among orthopedic surgeons with no hand surgery line (%),8.9,6.8,closest match to the AAMC orthopedic surgery group,https://www.aamc.org/data-reports/data/2025-key-findings
+clinicians with a hand surgery line in the orthopedic group,1804,,Medicare file only,
+women among clinicians with a hand surgery line (%),17.0,,Medicare file only,
+women among pediatricians (%),60.4,66.7,,https://www.aamc.org/data-reports/data/2025-key-findings
+women among OB/GYNs (%),69.8,64.1,,https://www.aamc.org/data-reports/data/2025-key-findings
+women among orthopedic surgeons (%),9.4,6.8,the Medicare file group includes hand surgery,https://www.aamc.org/data-reports/data/2025-key-findings

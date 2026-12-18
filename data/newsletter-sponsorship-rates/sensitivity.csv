@@ -1,0 +1,5 @@
+rule,newsletters,main_slot_median_usd,per_1000_subscribers_median_usd,per_1000_under_5000_median_usd,per_1000_100000_or_more_median_usd,under_5000_as_multiple_of_100000_or_more
+Cheapest main-slot price per newsletter (used in this note),302,400,23.62,62.50,7.77,8.04
+Highest main-slot price per newsletter,302,450,24.66,63.33,7.77,8.15
+"Bootstrap, 10,000 resamples of both size groups: 2.5th percentile of the multiple",100,,,,,4.35
+"Bootstrap, 10,000 resamples of both size groups: 97.5th percentile of the multiple",100,,,,,16.50

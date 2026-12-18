@@ -1,0 +1,21 @@
+term,definition
+send,"Every email in the sent-email log from 1 October 2025 to 22 September 2026, except emails to test and internal addresses. First emails and follow-ups both count."
+test or internal address,"A recipient address with 100 or more logged emails in scope (deliverability monitoring and inbox-placement test addresses), or an address that is itself one of the platform's sending mailboxes. Emails to these addresses and replies from them are left out."
+contact,"A distinct recipient address, compared in lower case. A contact emailed in two months counts in both."
+workspace,A client account on the sending platform. The operator's own outbound program is one of them.
+raw reply,"Every inbound message recorded as a reply, from any address other than a test or internal address."
+automated reply,"Classifier label ""automated_reply"", ""out of office"", ""error notification"" (bounce and delivery-error notices) or ""automated referral"", or any reply the platform flagged as automated."
+human reply,"A first response from a person, not flagged as automated: labels ""possibly interested"", ""question"", ""contact later"", ""manual referral"", ""zero interest"", ""unsubscribe me"", ""remove me"", ""not intested"", ""wrong person/company"", ""pitching me sth"", ""unclear response"", ""unclear"", ""neutral"", ""interesting statement"", ""client already"", ""out of business""."
+positive reply,"A human reply labeled ""possibly interested"", ""question"", ""contact later"" or ""manual referral""."
+other reply,"Label ""ongoing_conversation"" (a later message in a conversation already under way), and every other label: empty, spam, test, warm-up and messages from the client's own team. Counted in raw replies only."
+rate per send,"Replies received in a calendar month divided by prospect emails sent in that month, times 100."
+rate per contact,"Distinct contacts who sent a reply of that kind in a calendar month divided by distinct contacts emailed in that month, times 100."
+automated share,"Automated replies divided by raw replies, times 100."
+linked reply,A reply matched to the latest logged email from the same workspace to the replying address sent before the reply.
+position,The order of an email among all logged emails from the same workspace to the same address. 1 is the first email; 2 or later is a follow-up. The log does not store sequence steps.
+linked rate,"Linked replies to emails sent in a period divided by emails sent in that period, times 100. Used for position and same-workspace comparisons."
+same-workspace comparison,"Workspaces that sent at least 5,000 prospect emails in May to June 2026 and at least 5,000 in July to August 2026, compared on linked rates by the month each email was sent. A workspace counts as lower when its own linked rate in July to August is below its own rate in May to June."
+log capture,"Share of the emails the operator's own system marked sent in a month that appear in the sent-email log (same workspace, same address, sent within 3 days)."
+status small,"Fewer than 10,000 sends in the month. No rates."
+status log incomplete,"Log capture under 90%. No rates, because replies to emails missing from the log would be counted against too few sends."
+status partial month,"September 2026, 1 to 22 September. Replies to the latest emails were still arriving when the data were read."

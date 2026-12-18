@@ -1,0 +1,51 @@
+finding,measure,value_2026_09_23,value_2026_09_29,file
+1,US events in the price sample,471,569,price-ladder-by-size.csv
+1,priced packages at those events,3321,4107,price-ladder-by-size.csv
+1,"median price of the cheapest package, US dollars",2500,2225,price-ladder-by-size.csv
+1,"median price of the most expensive package, US dollars",15000,16000,price-ladder-by-size.csv
+1,median ratio of top to cheapest package,7.1,7.3,price-ladder-by-size.csv
+1,"25th percentile of the cheapest package, US dollars",1000,1000,price-ladder-by-size.csv
+1,"75th percentile of the cheapest package, US dollars",5000,5000,price-ladder-by-size.csv
+1,"25th percentile of the most expensive package, US dollars",8000,8000,price-ladder-by-size.csv
+1,"75th percentile of the most expensive package, US dollars",32750,35000,price-ladder-by-size.csv
+2,"Bronze: median price, US dollars",3500,4000,prices-by-tier-name.csv
+2,Bronze: events,156,187,prices-by-tier-name.csv
+2,"Silver: median price, US dollars",6100,6501,prices-by-tier-name.csv
+2,Silver: events,235,284,prices-by-tier-name.csv
+2,"Gold: median price, US dollars",10000,10000,prices-by-tier-name.csv
+2,Gold: events,246,299,prices-by-tier-name.csv
+2,"Platinum: median price, US dollars",15000,15000,prices-by-tier-name.csv
+2,Platinum: events,212,261,prices-by-tier-name.csv
+2,"Diamond: median price, US dollars",20000,20000,prices-by-tier-name.csv
+2,Diamond: events,103,123,prices-by-tier-name.csv
+2,"Exhibit booth or table: median price, US dollars",3500,3550,prices-by-tier-name.csv
+2,Exhibit booth or table: events,75,92,prices-by-tier-name.csv
+3,"Under 500 attendees: median most expensive package, US dollars",13750,14500,price-ladder-by-size.csv
+3,Under 500 attendees: events,112,126,price-ladder-by-size.csv
+3,"2,000 to 9,999 attendees: median most expensive package, US dollars",30000,30000,price-ladder-by-size.csv
+3,"2,000 to 9,999 attendees: events",60,75,price-ladder-by-size.csv
+4,events with a public sponsor list,787,944,sponsors-per-event.csv
+4,median sponsors named per event,6.0,6.0,sponsors-per-event.csv
+4,events naming 2 or fewer sponsors,256,290,sponsors-per-event.csv
+4,"events naming 2 or fewer sponsors, percent",32.5,30.7,sponsors-per-event.csv
+4,"events of 10,000 or more attendees: median sponsors named",10.0,9.0,sponsors-per-event.csv
+4,"events of 10,000 or more attendees with a sponsor list",46,131,sponsors-per-event.csv
+5,companies matched to a web domain,10814,54357,repeat-companies.csv
+5,listings of those companies,12545,85375,repeat-companies.csv
+5,companies named at two or more events,893,7571,repeat-companies.csv
+5,"companies named at two or more events, percent",8.3,13.9,repeat-companies.csv
+5,"share of listings held by companies at two or more events, percent",20.4,30.5,repeat-companies.csv
+5,companies named at 10 or more events,12,68,repeat-companies.csv
+5,Microsoft: events named at,36,67,top-companies.csv
+5,Google: events named at,30,54,top-companies.csv
+5,Amazon: events named at,24,44,top-companies.csv
+5,"exhibitor rows on exhibitor lists, all editions",10551,109847,rows-by-role.csv
+5,editions with an exhibitor list,21,236,rows-by-role.csv
+6,"trade shows with a full exhibitor list (the 29 September count includes Map Your Show list exports, loaded after 23 September)",14,98,exhibitors-per-show.csv
+6,trade shows with a full exhibitor list under the 23 September query (Map Your Show exports not counted),14,60,"exhibitors-per-show.csv, 23 September query"
+6,"largest exhibitor list, exhibitors",2574,4170,exhibitors-per-show.csv
+6,show with the largest exhibitor list,Summer Fancy Food Show 2026,CES 2026,exhibitors-per-show.csv
+method,events in the database,2143,2697,coverage.csv
+method,editions in the database,2355,3022,coverage.csv
+method,data read on,2026-09-23,2026-09-29,coverage.csv
+1,events left out as found through a search that named a dollar amount,70,72,price-sensitivity.csv

@@ -1,0 +1,30 @@
+step,level,measure,count,note
+0a,database,newsletters checked for an advertise page before 2026-09-29,11362,"by the database crawler that looks for advertise, sponsor and media kit pages"
+0b,database,"of those, an advertise page found",2556,
+0c,database,"of those, at least one price stored from that page",974,"38.1% of the 2,556; prices as the database stored them, before the pages were read again"
+1,database,prices stored before 2026-09-29 00:00 UTC,5017,"every price the database had found on a newsletter advertise page, rate card or booking storefront"
+2,database,newsletters with a stored price,1290,
+3,database,pages with a stored price,1400,the pages read again on 29 September 2026
+4,database,stored prices labeled main slot,777,labels the database gave each price; not used in this note
+5,database,stored prices labeled other slot,435,
+6,database,stored prices labeled classified,314,
+7,database,stored prices with no placement label,3491,
+8,pages,"pages on a third-party newsletter directory, left out",185,directory pages that show one preview price per newsletter and keep exact rates behind a sign-up
+9,pages,pages that did not load on 29 September 2026,67,"blocked, rate-limited, gone or timed out"
+10,pages,pages with no dollar amount on 29 September 2026,93,
+11,pages,pages read,1055,
+12,pages,pages that list more than one newsletter,139,publisher pages and storefronts selling several newsletters; each newsletter is kept apart
+13,items,priced items on the pages read,4504,priced-items-read.csv breaks these down
+14,items,items kept,1133,"one placement in one newsletter issue or send, in US dollars, price printed on the page"
+15,newsletters,newsletters with a kept price,491,after merging the same newsletter found on two pages
+16,newsletters,newsletters with a kept main-slot price,331,
+17,newsletters,"of those, no list size stated on the page",22,left out of the per-subscriber figures
+18,newsletters,"of those, a stated list under 500",7,left out of the per-subscriber figures
+19,newsletters,newsletters in the per-subscriber figures,302,main-slot price and a stated list of 500 or more
+20,check,main-slot prices in a random sample read by hand against their pages,40,drawn from all 331 newsletters with a main slot
+21,check,"of those, the top placement in one issue",38,
+22,check,"of those, an event listing read as the main slot",1,that newsletter lists its headline slot at a higher price
+23,check,"of those, a page that does not say how many issues the price buys",1,
+24,check,rows in newsletters-200000-plus.csv checked by hand,15,price and list size compared with the page read
+25,newsletters,"newsletters with a main slot and a stated list of 200,000 or more",16,all but one are named in newsletters-200000-plus.csv; the one left out is a Sponsor Radar customer or has used its tools
+26,newsletters,"of the 302 in the per-subscriber figures, read only on passionfroot.me",237,245 of the 331 newsletters with a main slot

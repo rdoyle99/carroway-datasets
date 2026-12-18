@@ -1,0 +1,7 @@
+service,price_published,free_access,sponsor_lists_by_event,exhibitor_lists,package_prices,named_contacts,criteria_met,price_as_published,source
+ConferenceDB,1,1,1,1,1,0,5,"Free, no account",https://conferencedatabase.com/
+ConferenceGrid,1,1,1,1,0,0,4,"""$0 For now"" (beta), up to 250 conferences and 5,000 companies",https://conferencegrid.com/pricing
+ExhibitorsData,1,0,0,1,0,1,3,"$20 for 200 records, $70 for 750",https://exhibitorsdata.com/pricing
+Expolista,1,0,0,1,0,1,3,"One-time per show: CES 2027 USD 363.30, ALUMINIUM 2026 USD 237.3",https://expolista.com/pricing
+SponsorPitch,1,1,0,0,0,1,3,"Free (10 sponsor pages, 5 contacts); Prospector $39 a user a month billed yearly, $54 monthly",https://app.sponsorpitch.com/pricing
+SponsorUnited,0,0,0,0,0,1,1,Not published; Book a Demo,https://www.sponsorunited.com/

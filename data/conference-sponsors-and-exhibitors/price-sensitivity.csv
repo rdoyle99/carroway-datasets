@@ -1,0 +1,12 @@
+sample,events,entry_median_usd,top_median_usd
+Main sample: found without a dollar amount in the search,569,2225,16000
+Left out: found through a search that named a dollar amount,72,3000,20750
+Both together,640,2500,19750
+"ConferenceDB pricing page until 29 September 2026, 15:34 ET: every stored price above zero as stored, any country or year, latest priced edition per event",943,2500,18750
+"ConferenceDB pricing page from 29 September 2026, 15:34 ET to 16:15 ET: packages priced in US dollars read from the price text and the event country, any country or year, latest priced edition per event",691,2500,20000
+"ConferenceDB pricing page from 29 September 2026, 16:15 ET: packages published in US dollars by the stored currency label, any country or year, latest priced edition per event",745,2500,20000
+"Same rules, events in the United States only",665,2500,20000
+"Same rules, events in the United States dated 2025 to 2028",639,2500,20000
+"Same rules, events in the United States dated 2025 to 2028, without the events found through dollar-amount searches",568,2263,16360
+"Same as the row above, taking each event's edition with the most priced packages instead of its latest",568,2263,16000
+"Events whose packages are all in other currencies or carry a plain $ at an event outside the US, left out of ConferenceDB's figures since 16:15 ET",171,,

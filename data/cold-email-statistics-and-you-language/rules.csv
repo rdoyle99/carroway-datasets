@@ -1,0 +1,6 @@
+trait,rule
+stat_or_percent,"yes when the lowercased body has a number followed by a percent sign, with at most one space between (12%, 3.5 %), or a number followed directly by x as its own word (3x, 2.5x, 10x; ""3 x"" does not count)"
+you_vs_we,"counts of you, your, you're, yours against i, we, our, my, me, us, i'm, we're as whole words in the lowercased body; more you, even (equal counts, including emails with neither), or more I/we"
+customer_story,"yes when the body has one of: helped (which also covers recently helped), we work with, worked with, clients like, customers like, companies like, ""for example, we"""
+hedge_words,"yes when the body has one of: might, seems, could, perhaps, maybe, possibly, wondering"
+ps,"yes when any line of the email, including after the sign-off, starts with P.S. or PS (no word boundary is required after PS)"

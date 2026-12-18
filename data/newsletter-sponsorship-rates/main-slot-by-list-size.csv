@@ -1,0 +1,7 @@
+list_size,newsletters,median_subscribers,main_slot_p25_usd,main_slot_median_usd,main_slot_p75_usd,per_1000_subscribers_p25_usd,per_1000_subscribers_median_usd,per_1000_subscribers_p75_usd,per_1000_median_as_multiple_of_100000_or_more
+"Under 5,000",61,2400,95,149,250,34.09,62.50,117.65,8.04
+"5,000 to 19,999",89,10000,240,320,575,20.00,37.50,58.33,4.82
+"20,000 to 49,999",76,30000,300,500,1000,10.92,19.01,37.70,2.45
+"50,000 to 99,999",37,70000,450,900,1400,5.84,11.25,20.00,1.45
+"100,000 or more",39,173000,464,1497,4000,2.62,7.77,18.56,1.00
+All sizes,302,20000,200,400,972,11.93,23.62,52.31,3.04

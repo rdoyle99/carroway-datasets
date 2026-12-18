@@ -1,0 +1,5 @@
+trigger_words_in_body,first_emails,human_replies,human_reply_rate_pct,interested_replies,interested_rate_pct,largest_sender_share_pct,human_reply_rate_without_largest_sender_pct,shown
+none,1018076,6979,0.69,2003,0.2,16.3,0.62,yes
+1,92476,686,0.74,183,0.2,15.1,0.72,yes
+2,5837,51,0.87,5,0.09,19.3,0.88,yes
+3 or more,355,4,,1,,36.1,,no

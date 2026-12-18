@@ -1,0 +1,9 @@
+platform,list_size,newsletters,median_subscribers,main_slot_median_usd,per_1000_subscribers_median_usd
+beehiiv,"Under 20,000",47,6300,250,41.24
+beehiiv,"20,000 to 99,999",40,43950,500,15.65
+beehiiv,"100,000 or more",8,178500,2125,7.70
+beehiiv,All sizes,95,20500,375,21.98
+Substack,"Under 20,000",35,8000,250,36.23
+Substack,"20,000 to 99,999",22,41000,676,19.62
+Substack,"100,000 or more",6,146500,1686,13.10
+Substack,All sizes,63,16700,400,27.14

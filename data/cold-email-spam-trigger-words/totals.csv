@@ -1,0 +1,3 @@
+scope,first_emails,human_replies,human_reply_rate_pct,interested_replies,interested_rate_pct,sending_workspaces,largest_sender_share_pct,window_from,window_to
+all first emails,1116744,7720,0.69,2192,0.2,57,16.1,2025-10-06,2026-10-09
+largest sender removed,936404,5896,0.63,1530,0.16,56,,2025-10-06,2026-10-09

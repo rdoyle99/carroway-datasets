@@ -1,0 +1,23 @@
+step,measure,value,note
+1,window start (issue publication date),2026-06-01,issues published on or after this date
+2,window end (issue publication date),2026-09-22,issues published on or before this date
+3,snapshot,2026-09-23 00:00:00+00,rows stored before this time (UTC)
+4,newsletters in the database,207745,"every newsletter on file, read or not"
+5,issues read in the window,260443,issues published in the window whose text was read
+6,newsletters with an issue read in the window,75504,
+7,sponsor rows extracted from those issues,23947,"every row the extractors wrote, before any filter"
+8,sponsor rows whose text reads as an ad,11237,tracked ad link or ad wording such as sponsored by or in partnership with
+9,ad rows from organizations flagged as non-advertisers,103,removed
+10,ad rows where the advertiser is the newsletter itself,50,removed as self-promotion
+11,placements,11084,"one organization in one issue, duplicates counted once"
+12,issues with at least one sponsor,7378,
+13,newsletters with at least one sponsor,2531,
+14,placements through a click-tracking domain,178,"advertiser hidden; kept in sponsor rates, left out of brand counts"
+15,placements with a visible brand,10906,placements minus those through click-tracking domains
+16,brand placements,10482,"one brand in one issue, brands grouped by web domain; a second organization or domain of the same brand in the same issue counts once"
+17,brands,4195,
+18,newsletters in the rate sample,14645,"found through platform-wide lists, 3 or more issues read"
+19,rate sample: newsletters with at least one sponsor,1511,
+20,rate sample: newsletters with a public subscriber count,9556,
+21,rate sample: newsletters with no subscriber count,5089,
+22,"rate sample: no subscriber count, with at least one sponsor",477,

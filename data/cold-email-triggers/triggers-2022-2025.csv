@@ -1,0 +1,11 @@
+trigger,campaigns,clients,sends,positives,positive_per_send_pct,positives_per_1000_sends,lift_vs_baseline,single_client_majority
+Event attendee or exhibitor list,8,4,28565,382,1.3,13.4,5.2,yes
+Recent launch,12,10,25496,265,1.0,10.4,4.0,no
+New in role,5,5,29435,99,0.3,3.4,1.3,yes
+Other list sources (mixed),31,21,190519,558,0.3,2.9,1.1,no
+Firmographic list (baseline),483,167,2103450,5446,0.3,2.6,1.0,no
+Ad or sponsorship spend,11,8,60201,130,0.2,2.2,0.8,no
+Funding,44,33,121591,186,0.2,1.5,0.6,no
+Technographic,63,30,294400,411,0.1,1.4,0.5,no
+Hiring (job posts),12,10,23017,24,0.1,1.0,0.4,no
+Lookalike of current customers,5,4,20008,19,0.1,0.9,0.4,no

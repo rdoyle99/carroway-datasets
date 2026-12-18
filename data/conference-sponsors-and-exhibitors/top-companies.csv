@@ -1,0 +1,69 @@
+company,domain,events,events_as_sponsor,events_as_exhibitor,events_as_partner
+Microsoft,microsoft.com,67,52,13,2
+Google,google.com,54,46,7,1
+Amazon,amazon.com,44,29,15,0
+IBM,ibm.com,41,30,11,0
+Deloitte,deloitte.com,40,28,10,2
+Siemens,siemens.com,27,20,7,0
+Meta,meta.com,25,21,3,1
+Accenture,accenture.com,24,16,7,1
+Adobe,adobe.com,24,14,10,0
+Dell,dell.com,24,8,16,1
+Cisco,cisco.com,23,15,8,0
+Intel Corporation,intel.com,23,16,7,0
+NVIDIA,nvidia.com,23,17,6,0
+Samsung,samsung.com,22,8,13,1
+Oracle,oracle.com,21,12,9,0
+PwC,pwc.com,20,16,4,0
+Pfizer,pfizer.com,19,16,2,1
+Salesforce,salesforce.com,19,14,5,0
+Johnson & Johnson,jnj.com,17,15,0,2
+KPMG,kpmg.com,16,9,7,0
+ServiceNow,servicenow.com,16,7,9,0
+TikTok,tiktok.com,15,10,5,0
+"Visa, Inc.",visa.com,15,12,3,0
+Walmart,walmart.com,15,6,9,0
+AbbVie,abbvie.com,14,11,3,0
+Bayer,bayer.com,14,10,4,0
+Cloudflare,cloudflare.com,14,9,5,0
+Honeywell,honeywell.com,14,5,9,0
+Snowflake,snowflake.com,14,10,4,0
+AstraZeneca,astrazeneca.com,13,11,2,0
+Databricks,databricks.com,13,8,4,1
+Epson,epson.com,13,3,10,0
+JPMorgan Chase & Co.,jpmorgan.com,13,9,4,0
+Novartis,novartis.com,13,11,2,0
+Thermo Fisher Scientific,thermofisher.com,13,6,7,0
+Bank of America,bankofamerica.com,12,10,2,0
+BASF,basf.com,12,8,4,0
+Datadog,datadoghq.com,12,10,1,1
+Evonik,evonik.com,12,2,10,0
+GE HealthCare,gehealthcare.com,12,7,5,0
+Keyence,keyence.com,12,1,11,0
+Eli Lilly and Company,lilly.com,12,10,2,0
+Medtronic,medtronic.com,12,8,3,1
+SAP,sap.com,12,7,5,0
+Schneider Electric,se.com,12,3,9,0
+Sherwin-Williams,sherwin-williams.com,12,3,9,0
+Stripe,stripe.com,12,9,3,0
+3M,3m.com,11,7,4,0
+Amgen,amgen.com,11,10,1,0
+Cargill,cargill.com,11,3,8,0
+Infosys,infosys.com,11,6,4,1
+Mastercard,mastercard.com,11,8,3,0
+PayPal,paypal.com,11,6,4,1
+Red Hat,redhat.com,11,7,3,1
+T-Mobile,t-mobile.com,11,4,7,0
+Verizon,verizon.com,11,8,3,0
+Beckhoff,beckhoff.com,10,1,9,0
+Capgemini,capgemini.com,10,4,6,0
+Carahsoft,carahsoft.com,10,6,4,0
+ExxonMobil,exxonmobil.com,10,7,3,0
+LG,lg.com,10,3,7,0
+Lockheed Martin,lockheedmartin.com,10,7,3,0
+Purdue University,purdue.edu,10,5,5,0
+Sanofi,sanofi.com,10,9,1,0
+Schmalz,schmalz.com,10,0,10,0
+Shell,shell.com,10,8,2,0
+Shopify,shopify.com,10,6,4,0
+VIPColor Technologies,vipcolor.com,10,0,10,0

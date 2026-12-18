@@ -1,0 +1,5 @@
+scope,sends,raw_replies,automated_replies,human_replies,positive_replies,raw_reply_rate_pct,automated_share_of_replies_pct,human_reply_rate_pct,positive_reply_rate_pct,note
+"All logged emails and all replies, Oct 2025 to Sep 2026",1667319,39575,23012,9944,3291,2.37,58.1,0.60,0.20,Replies from October to December 2025 answer emails the log does not hold
+"All logged emails and all replies, Jan to Sep 2026",1666899,31371,18218,7670,2652,1.88,58.1,0.46,0.16,Sends still include test and internal addresses
+"Prospect emails and their replies, Jan to Sep 2026",1222684,30291,18143,7642,2646,2.48,59.9,0.63,0.22,Test and internal addresses removed; the log is incomplete for January to April
+"Prospect emails and their replies, May to Aug 2026",736078,16090,10936,3497,1298,2.19,68.0,0.48,0.18,Complete-log months; the pooled rates this note reports

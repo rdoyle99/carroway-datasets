@@ -1,0 +1,23 @@
+era,precedence,trigger,assigned_by,rule
+2022-2025,1,Event attendee or exhibitor list,Keyword rule on the company part of the targeting label,"Mentions attendees, attending, exhibitors, a conference, summit, expo, trade show, event, or a named event week. Labels describing event-management companies are excluded. The role part is not read for this rule because event roles appear as job functions."
+2022-2025,2,Recent launch,Keyword rule on the full targeting label,"Mentions a launch (launch, launched, launches), a product-launch site, an AI tools directory the companies were listed on, or companies founded within the last year."
+2022-2025,3,New in role,Keyword rule on the full targeting label,"Mentions a recent hire into the target role (recently hired, hired within a stated period) or a contact who moved to a new job or company."
+2022-2025,4,Hiring (job posts),Keyword rule on the full targeting label,Mentions that the company is hiring.
+2022-2025,5,Funding,Keyword rule on the full targeting label,"Mentions funding, funded, a funding series or seed round, venture backing, fundraising, or an accelerator. Labels that say non-venture-backed are excluded."
+2022-2025,6,Ad or sponsorship spend,Keyword rule on the full targeting label,"Mentions that the company runs ads, has a stated monthly ad spend, advertises on a named ad platform, or sponsors newsletters. Labels that say the company is not running ads are excluded."
+2022-2025,7,Technographic,Keyword rule on the full targeting label,"Says the company uses, installed or is built on a technology, or names a specific software product or platform (including technology partner programs). Two labels in which ""using"" referred to search keywords or to the email copy are excluded."
+2022-2025,8,Lookalike of current customers,Keyword rule on the full targeting label,Mentions lookalikes.
+2022-2025,9,Other list sources (mixed),Keyword rule on the full targeting label,"Lists that are neither a trigger above nor firmographic: client-supplied or hand-built lists, re-sends to earlier prospects, website visitors, social followers, authors of research papers or books, former employees of current customers, companies acquired by a named buyer, a stated growth metric, or search-ranking lists. Website visitor lists came from one client, too few for their own row."
+2022-2025,10,Firmographic list (baseline),No rule above matched,"Every labeled campaign that matched no rule above: lists defined by industry, size, location, revenue, founding year, team size or job title."
+2025-2026,,Newly hired executive,Play type set on the platform when the play was created,Intent play whose signal is a person recently hired into a target role.
+2025-2026,,Hiring (job posts),Play type set on the platform when the play was created,Intent play whose signal is an open job post at the company.
+2025-2026,,Funding,Play type set on the platform when the play was created,Intent play whose signal is a recent funding round.
+2025-2026,,Third-party intent data,Play type set on the platform when the play was created,Intent play whose signal is research-topic intent from a third-party B2B intent data provider.
+2025-2026,,Running ads,Play type set on the platform when the play was created,Intent play whose signal is that the company is running online ads.
+2025-2026,,Follower of a competitor's company page,Play type set on the platform when the play was created,Competitor play targeting people who follow a competitor's company page on a professional social network.
+2025-2026,,Competitor named in job posts,Play type set on the platform when the play was created,Competitor play targeting companies whose job posts mention a competitor's product.
+2025-2026,,Lookalike of current customers,Play type set on the platform when the play was created,Companies similar to the client's current customers.
+2025-2026,,Lookalike of named target accounts,Play type set on the platform when the play was created,Companies similar to a list of accounts the client named as ideal customers.
+2025-2026,,Custom play (free-form targeting),Play type set on the platform when the play was created,Targeting written by hand for one client. Mixed; not reclassified.
+2025-2026,,Firmographic list (baseline),Play type set on the platform when the play was created,"Total-market play: every company that fits the industry, size, location and title filters."
+2025-2026,,Left out (fewer than 3 workspaces),Play types run at 500+ sends by fewer than 3 workspaces,"Recent launch, engaged with a social post, website visitors, and uses a competitor's product. Engaged with an influencer, a keyword or a company page had no play at 500+ sends."

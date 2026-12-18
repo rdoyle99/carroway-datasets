@@ -1,0 +1,11 @@
+step,what,rows
+1,ns_sponsorships rows stored before 2026-10-01 00:00 UTC,35005
+2,of which linked to an issue that was read,31620
+3,"of which not linked to an issue (sponsor-page logos and articles that name a sponsor, dated by the day they were read, so left out)",3385
+4,"issue-linked rows that pass the credibility, brand, newsletter and date rules",13172
+5,ads: one row per brand per issue,12885
+6,brands behind those ads (registrable domain),4428
+7,newsletters behind those ads,2725
+8,ads dated 2026-06-02 to 2026-09-29,12494
+9,eligible issues dated 2026-06-02 to 2026-09-29 (all 30-day windows together),254103
+10,eligible newsletters with an issue read in that period,75858

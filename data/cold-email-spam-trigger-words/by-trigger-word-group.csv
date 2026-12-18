@@ -1,0 +1,11 @@
+group,uses_group,first_emails,human_replies,human_reply_rate_pct,interested_replies,interested_rate_pct,largest_sender_share_pct,human_reply_rate_without_largest_sender_pct,shown
+money and free-offer words,yes,32571,245,0.75,78,0.24,37.7,0.65,yes
+money and free-offer words,no,1084173,7475,0.69,2114,0.19,16.2,0.63,yes
+urgency words,yes,12933,78,0.6,14,0.11,20.3,0.6,yes
+urgency words,no,1103811,7642,0.69,2178,0.2,16.3,0.63,yes
+hype and guarantee words,yes,53409,425,0.8,98,0.18,17.3,0.83,yes
+hype and guarantee words,no,1063335,7295,0.69,2094,0.2,16.1,0.62,yes
+pushy calls to action,yes,1269,6,,0,,60.1,,no
+pushy calls to action,no,1115475,7714,0.69,2192,0.2,16.2,0.63,yes
+scam-style phrases,yes,996,6,,1,,25.0,,no
+scam-style phrases,no,1115748,7714,0.69,2191,0.2,16.1,0.63,yes

@@ -1,0 +1,5 @@
+group,human_reply_rate_pct
+no trigger words,0.69
+money and free-offer words,0.75
+urgency words,0.6
+hype and guarantee words,0.8

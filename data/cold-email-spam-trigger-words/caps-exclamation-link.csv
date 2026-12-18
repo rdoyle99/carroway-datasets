@@ -1,0 +1,8 @@
+check,value,first_emails,human_replies,human_reply_rate_pct,interested_replies,interested_rate_pct,largest_sender_share_pct,human_reply_rate_without_largest_sender_pct,shown
+all-caps words,none,980087,6832,0.7,1970,0.2,17.7,0.63,yes
+all-caps words,1 to 2,131734,834,0.63,207,0.16,29.8,0.62,yes
+all-caps words,3 or more,4923,54,,15,,74.8,,no
+exclamation mark,yes,35192,191,0.54,34,0.1,10.0,0.54,yes
+exclamation mark,no,1081552,7528,0.7,2157,0.2,16.3,0.63,yes
+link in the email,yes,2201,14,0.64,1,0.05,40.9,0.64,yes
+link in the email,no,1114543,7705,0.69,2190,0.2,16.2,0.63,yes

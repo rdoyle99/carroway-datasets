@@ -1,0 +1,37 @@
+era,measure,value,note
+all,companies in the outbound history,416,client accounts across both platforms
+all,companies with recorded sends,245,
+all,"sends, both platforms",5587325,"every recorded send, all targeting types"
+all,earliest client sign-up year,2022,client records from the first platform
+all,data read on,2026-09-22,both platforms
+all,minimum sends per campaign or play,500,smaller campaigns and plays are excluded in both periods
+all,minimum clients or workspaces per reported row,3,
+2022-2025,campaign records,1322,
+2022-2025,records without reply counters,178,excluded
+2022-2025,records without reply counters that carry sends,20,per-client totals added by a later sync; excluded
+2022-2025,sends in those records,1195753,excluded
+2022-2025,campaigns with reply counters,1144,
+2022-2025,campaigns with reply counters and 500+ sends,684,
+2022-2025,"of those, campaigns with no targeting label",10,excluded
+2022-2025,sends in unlabeled campaigns,13932,excluded
+2022-2025,campaigns analyzed,674,
+2022-2025,clients analyzed,189,
+2022-2025,sends analyzed,2896682,
+2022-2025,positives analyzed,7520,
+2022-2025,clients with website visitor campaigns at 500+ sends,1,counted in other list sources (mixed)
+2022-2025,first recorded send date,2023-04-03,some campaign records have no dates
+2022-2025,last recorded send date,2025-05-26,
+2025-2026,first send on the second platform,2025-10-06,
+2025-2026,first play created,2026-03-02,read-only query of play records on 2026-09-23
+2025-2026,plays with performance counts,1009,
+2025-2026,plays with 500+ sends,336,
+2025-2026,plays left out: type run at 500+ sends by fewer than 3 workspaces,5,Recent launch; Engaged with a social post; Website visitors; Uses a competitor's product
+2025-2026,sends in plays left out,10257,
+2025-2026,workspaces with website visitor plays at 500+ sends,1,left out
+2025-2026,play types with no play at 500+ sends,3,Engaged with an influencer; Engaged with a keyword; Engaged with a company page
+2025-2026,plays analyzed,331,
+2025-2026,workspaces analyzed,47,
+2025-2026,sends analyzed,954721,
+2025-2026,positives analyzed,1968,
+2025-2026,plays with replies used to check the positive definition,728,read-only query of reply records on 2026-09-23
+2025-2026,plays for which the rule reproduced the stored positive count exactly,722,the other 6 were within 2

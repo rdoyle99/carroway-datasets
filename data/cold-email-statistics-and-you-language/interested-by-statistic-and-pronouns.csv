@@ -1,0 +1,6 @@
+group,interested_rate_pct,interested_rate_without_largest_sender_pct,first_emails
+No percent or multiple,0.217,0.182,920253
+Percent or multiple in the body,0.163,0.103,257117
+More I/we than you,0.23,0.199,538231
+More you than I/we,0.172,0.128,427834
+Even,0.21,0.152,211305

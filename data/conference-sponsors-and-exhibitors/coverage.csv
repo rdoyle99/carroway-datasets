@@ -1,0 +1,31 @@
+part,measure,value,note
+all,data read on,2026-09-29,read-only queries
+all,first edition added,2026-07-31,the collector began on this date
+all,last edition added,2026-09-29,
+all,events,2697,conferences and trade shows with at least one edition
+all,editions,3022,
+all,editions found through a sponsorship or exhibitor prospectus document,932,
+all,editions found on an event ticketing or registration platform,1506,
+all,editions read on the event's own website,419,"seeded from public event lists or a checked list of large vendor-run events, or a large event's own sponsor page"
+all,"editions loaded from a floor plan, exhibitor directory or exhibitor list export",165,
+all,editions dated 2025 to 2028,2768,in scope for every analysis
+all,editions dated before 2025,155,excluded
+all,editions dated after 2028,3,excluded
+all,editions with no date,96,excluded
+all,in-scope editions with a stated attendance,1318,
+all,in-scope editions with no stated attendance,1450,
+lists,"company rows on sponsor, exhibitor and partner lists",125684,"all roles, all editions"
+lists,companies named on those lists,84515,
+lists,"company records matched to a web domain by a search step, 24 to 29 September",20196,from the database's repair log
+lists,"company records matched to a web domain from a company database, 24 to 29 September",9275,from the database's repair log
+lists,in-scope editions with at least one company named as sponsor,976,
+prices,packages and items in the database,8064,all editions
+prices,packages with a price read as a number,6866,
+prices,packages copied from the database's own web pages,7,"estimates, all editions; removed by id"
+prices,priced packages at in-scope editions in the United States,4787,
+prices,"of those, packages kept after the currency, rate, ticket and minimum rules",4716,
+prices,editions with a kept package,657,
+prices,packages at editions found through searches that named a dollar amount,517,"left out; searches for ""platinum sponsor"" ""$10,000"" and ""gold sponsor"" ""$5,000"""
+prices,editions found through searches that named a dollar amount,73,left out
+prices,packages analyzed at editions kept,4199,before keeping one edition per event
+prices,"minimum package price kept, US dollars",250,lower prices were mostly per-person or per-square-foot rates and tickets

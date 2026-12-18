@@ -1,0 +1,911 @@
+profession,google_maps_category,emails,share_of_profession_pct
+Accountant,Accountant,7087,30.9
+Accountant,Tax preparation service,4420,19.3
+Accountant,Chartered accountant,4075,17.8
+Accountant,Accounting firm,1862,8.1
+Accountant,Tax Services,1580,6.9
+Accountant,Accountants,1437,6.3
+Accountant,Bookkeeping service,969,4.2
+Accountant,Tax preparation,636,2.8
+Accountant,Bookkeepers,382,1.7
+Accountant,Tax services,357,1.6
+Accountant,Accounting,60,0.3
+Accountant,Bookkeeper,46,0.2
+Accountant,Certified public accountant,5,0.0
+Accountant,Accounting Service,4,0.0
+Accountant,Tax Service,4,0.0
+Accountant,Tax Preparation Service,3,0.0
+Accountant,Accounting service,3,0.0
+Accountant,Tax consultant,1,0.0
+Accountant,Accounting & Bookkeeping,1,0.0
+Auto Repair Shop,Auto Repair,3435,32.1
+Auto Repair Shop,Auto repair,2570,24.0
+Auto Repair Shop,Car Body Shop,1531,14.3
+Auto Repair Shop,Body Shops,622,5.8
+Auto Repair Shop,Auto Detailing,474,4.4
+Auto Repair Shop,Tire shop,281,2.6
+Auto Repair Shop,Transmission shop,269,2.5
+Auto Repair Shop,Body shop,193,1.8
+Auto Repair Shop,Auto detailing,182,1.7
+Auto Repair Shop,Mechanic,166,1.6
+Auto Repair Shop,Transmission Repair,104,1.0
+Auto Repair Shop,Auto Glass Services,102,1.0
+Auto Repair Shop,Oil change service,99,0.9
+Auto Repair Shop,Auto glass service,91,0.9
+Auto Repair Shop,Oil Change Stations,90,0.8
+Auto Repair Shop,Body Shop,79,0.7
+Auto Repair Shop,Auto repair shop,52,0.5
+Auto Repair Shop,Transmission repair,47,0.4
+Auto Repair Shop,Auto glass shop,41,0.4
+Auto Repair Shop,Brake shop,41,0.4
+Auto Repair Shop,Auto glass repair service,37,0.3
+Auto Repair Shop,Auto Body Shops,34,0.3
+Auto Repair Shop,Smog Check Stations,23,0.2
+Auto Repair Shop,Tire repair shop,18,0.2
+Auto Repair Shop,Auto Glass Service,16,0.1
+Auto Repair Shop,Hybrid Car Repair,16,0.1
+Auto Repair Shop,Auto body shop,14,0.1
+Auto Repair Shop,Car Bodywork Mechanic,13,0.1
+Auto Repair Shop,Automotive Body Shop,7,0.1
+Auto Repair Shop,Auto Detailing Services,6,0.1
+Auto Repair Shop,Vehicle body shop,6,0.1
+Auto Repair Shop,Brake service & repair,5,0.0
+Auto Repair Shop,Oil change station,5,0.0
+Auto Repair Shop,Auto service station,3,0.0
+Auto Repair Shop,Oil Change Services,3,0.0
+Auto Repair Shop,Exhaust & muffler repair,2,0.0
+Auto Repair Shop,Tire,2,0.0
+Auto Repair Shop,Car repair and maintenance service,2,0.0
+Auto Repair Shop,Used tire shop,1,0.0
+Auto Repair Shop,Auto Detailing Service,1,0.0
+Auto Repair Shop,Brake Service & Repair,1,0.0
+Auto Repair Shop,Tire service,1,0.0
+Auto Repair Shop,Smog check station,1,0.0
+Auto Repair Shop,Oil Change Station,1,0.0
+Auto Repair Shop,Vehicle repair shop u00b7 Vehicle body shop u00b7 Towing service,1,0.0
+Car Dealership,Used car dealer,4292,49.8
+Car Dealership,Car dealer,3049,35.4
+Car Dealership,Car Dealers,414,4.8
+Car Dealership,Truck dealer,178,2.1
+Car Dealership,Used Car Dealers,140,1.6
+Car Dealership,Car Dealer,109,1.3
+Car Dealership,Car dealership,82,1.0
+Car Dealership,Used truck dealer,57,0.7
+Car Dealership,Commercial truck dealer,48,0.6
+Car Dealership,Motorcycle dealer,36,0.4
+Car Dealership,RV dealer,34,0.4
+Car Dealership,Motorcycle Dealers,30,0.3
+Car Dealership,Used Car & Truck Dealers,21,0.2
+Car Dealership,RV Dealers,21,0.2
+Car Dealership,Commercial Truck Dealers,16,0.2
+Car Dealership,Racing Car Dealer,15,0.2
+Car Dealership,Used Car Dealer,13,0.2
+Car Dealership,B2B Truck Dealers,9,0.1
+Car Dealership,Motorcycle Dealer,8,0.1
+Car Dealership,BMW motorcycle dealer,7,0.1
+Car Dealership,Second-hand Motorcycle Dealer,7,0.1
+Car Dealership,Vehicle dealership,5,0.1
+Car Dealership,Automotive Dealership,4,0.0
+Car Dealership,Smart Car dealer,3,0.0
+Car Dealership,Dump truck dealer,3,0.0
+Car Dealership,Commercial Truck Dealer,3,0.0
+Car Dealership,Truck dealer for businesses,3,0.0
+Car Dealership,Triumph motorcycle dealer,2,0.0
+Car Dealership,Kawasaki motorcycle dealer,2,0.0
+Car Dealership,Yamaha motorcycle dealer,2,0.0
+Car Dealership,Commercial Truck Dealership,1,0.0
+Car Dealership,Motorcycle Dealership,1,0.0
+Car Dealership,Indian Motorcycle dealer,1,0.0
+Car Dealership,Car dealership u00b7 Recreational Vehicle Dealership u00b7 Trailer Dealership,1,0.0
+Car Dealership,Electric motorcycle dealer,1,0.0
+Chiropractor,Chiropractor,13623,91.0
+Chiropractor,Chiropractors,1351,9.0
+Chiropractor,Chiropractic,3,0.0
+Cleaning Company,Home Cleaning,754,12.1
+Cleaning Company,Air duct cleaning service,705,11.3
+Cleaning Company,House cleaning service,602,9.7
+Cleaning Company,Pressure Washers,490,7.9
+Cleaning Company,Carpet cleaning service,442,7.1
+Cleaning Company,Pressure washing service,411,6.6
+Cleaning Company,Office Cleaning,386,6.2
+Cleaning Company,Janitorial service,377,6.0
+Cleaning Company,Air Duct Cleaning,332,5.3
+Cleaning Company,Cleaning service,327,5.2
+Cleaning Company,Carpet Cleaning,327,5.2
+Cleaning Company,Window cleaning service,294,4.7
+Cleaning Company,Home cleaning,233,3.7
+Cleaning Company,Carpet cleaning,158,2.5
+Cleaning Company,Commercial cleaning service,91,1.5
+Cleaning Company,Pressure washing,71,1.1
+Cleaning Company,Office cleaning,66,1.1
+Cleaning Company,Dryer vent cleaning service,36,0.6
+Cleaning Company,Janitorial services,25,0.4
+Cleaning Company,Upholstery cleaning service,24,0.4
+Cleaning Company,Cleaning services,17,0.3
+Cleaning Company,Housecleaning Services,14,0.2
+Cleaning Company,Cleaning Services,13,0.2
+Cleaning Company,Janitorial Services,8,0.1
+Cleaning Company,Cleaning Service,7,0.1
+Cleaning Company,Blast cleaning service,7,0.1
+Cleaning Company,Window Cleaning Services,6,0.1
+Cleaning Company,Pressure Washer,5,0.1
+Cleaning Company,Tile cleaning service,4,0.1
+Cleaning Company,Janitorial Service,1,0.0
+Cleaning Company,Industrial cleaning services,1,0.0
+Dentist,Dentist,27314,61.5
+Dentist,General Dentistry,2853,6.4
+Dentist,Dental clinic,2550,5.7
+Dentist,Orthodontist,2068,4.7
+Dentist,Paediatric Dentist,1923,4.3
+Dentist,Cosmetic dentist,1372,3.1
+Dentist,Cosmetic Dentists,961,2.2
+Dentist,General dentistry,684,1.5
+Dentist,Orthodontists,598,1.3
+Dentist,Dental implants periodontist,593,1.3
+Dentist,Endodontist,566,1.3
+Dentist,Oral surgeon,554,1.2
+Dentist,Oral Surgeons,429,1.0
+Dentist,Dentists,382,0.9
+Dentist,Periodontist,292,0.7
+Dentist,Pediatric Dentists,272,0.6
+Dentist,Prosthodontist,220,0.5
+Dentist,Dental implants provider,199,0.4
+Dentist,Endodontists,140,0.3
+Dentist,Periodontists,108,0.2
+Dentist,Emergency dental service,105,0.2
+Dentist,Pediatric dentist,70,0.2
+Dentist,Dental hygienist,34,0.1
+Dentist,Dental Care Services,31,0.1
+Dentist,Dental Hygienists,20,0.0
+Dentist,Dentist & Dental Office,20,0.0
+Dentist,Cosmetic Dentist,16,0.0
+Dentist,Dentist & dental surgery,10,0.0
+Dentist,Pediatric Dentist,10,0.0
+Dentist,General Dentist,8,0.0
+Dentist,Prosthodontists,8,0.0
+Dentist,General dentist,6,0.0
+Dentist,Oral Surgeon,2,0.0
+Dentist,Cosmetic Dentistry,1,0.0
+Dentist,Paediatric dentist,1,0.0
+Doctor,Doctor,2356,18.7
+Doctor,Dermatologist,1343,10.7
+Doctor,Doctors,1112,8.8
+Doctor,Internist,938,7.5
+Doctor,Pediatrician,819,6.5
+Doctor,Medical center,748,5.9
+Doctor,Family Practice,674,5.4
+Doctor,Pain Management Doctor,604,4.8
+Doctor,Medical centre,548,4.4
+Doctor,Medical Centers,465,3.7
+Doctor,Urgent care centre,391,3.1
+Doctor,Cardiologist,374,3.0
+Doctor,Family practice,305,2.4
+Doctor,Pediatricians,286,2.3
+Doctor,Medical group,278,2.2
+Doctor,Dermatologists,249,2.0
+Doctor,Urgent Care,224,1.8
+Doctor,General practitioner,129,1.0
+Doctor,Emergency Care Physician,91,0.7
+Doctor,Cardiologists,82,0.7
+Doctor,Infectious Disease Doctor,65,0.5
+Doctor,Physician assistant,53,0.4
+Doctor,Dermatology,51,0.4
+Doctor,Pediatric clinic,48,0.4
+Doctor,Osteopathic Physicians,46,0.4
+Doctor,Fertility Doctor,43,0.3
+Doctor,Urgent care clinic,40,0.3
+Doctor,Mens health physician,31,0.2
+Doctor,Pediatric neurologist,21,0.2
+Doctor,Medical Center,17,0.1
+Doctor,Hyperbaric medicine physician,15,0.1
+Doctor,Neonatal Doctor,15,0.1
+Doctor,Medical clinic,14,0.1
+Doctor,Infectious disease specialist,11,0.1
+Doctor,Pediatric gastroenterologist,11,0.1
+Doctor,Infectious Disease Specialists,9,0.1
+Doctor,Pediatric oncology,9,0.1
+Doctor,Paediatric Cardiologist,9,0.1
+Doctor,Pediatric orthopedic surgery,7,0.1
+Doctor,Pediatric orthopedic surgeon,4,0.0
+Doctor,Pediatric neurology,4,0.0
+Doctor,Pediatric endocrinologist,3,0.0
+Doctor,Pediatric pulmonologist,3,0.0
+Doctor,Pediatric dermatologist,3,0.0
+Doctor,Pediatric urologist,3,0.0
+Doctor,Public Medical Centre,3,0.0
+Doctor,Pediatric radiology,3,0.0
+Doctor,Pediatric hematologist,3,0.0
+Doctor,Osteopathic physician,3,0.0
+Doctor,Pediatric nephrologist,2,0.0
+Doctor,Pediatric oncologist,2,0.0
+Doctor,Pediatric surgeon,2,0.0
+Doctor,Pediatric pulmonology,2,0.0
+Doctor,Pediatric endocrinology,2,0.0
+Doctor,Pediatric rheumatologist,1,0.0
+Doctor,Pediatric cardiology,1,0.0
+Doctor,Family practice physician,1,0.0
+Doctor,Immunodermatologists,1,0.0
+Doctor,Pediatric anesthesiology,1,0.0
+Doctor,Pediatric gastroenterology,1,0.0
+Doctor,Family Doctor,1,0.0
+Electrician,Electrician,9402,76.4
+Electrician,Electricians,2133,17.3
+Electrician,Electrical installation service,755,6.1
+Electrician,Electrical repair shop,18,0.1
+Electrician,Electrician u00b7 Electronics shop u00b7 Security guard service,1,0.0
+Electrician,Electrical,1,0.0
+Financial Advisor,Financial planner,12094,57.2
+Financial Advisor,Financial Advising,2721,12.9
+Financial Advisor,Financial Advisor,2660,12.6
+Financial Advisor,Investment service,1313,6.2
+Financial Advisor,Financial advisor,1049,5.0
+Financial Advisor,Financial advising,942,4.5
+Financial Advisor,Financial service,285,1.3
+Financial Advisor,Financial Services,42,0.2
+Financial Advisor,Financial consultant,20,0.1
+Financial Advisor,Financial Service,5,0.0
+Financial Advisor,Financial Planner,2,0.0
+General Contractor,General Contractor,10679,26.1
+General Contractor,General Contractors,9417,23.1
+General Contractor,Construction Company,8421,20.6
+General Contractor,Contractor,7676,18.8
+General Contractor,Home builder,1783,4.4
+General Contractor,Custom home builder,1067,2.6
+General Contractor,Remodeller,856,2.1
+General Contractor,Construction company,231,0.6
+General Contractor,Building contractor,199,0.5
+General Contractor,General contractor,190,0.5
+General Contractor,Home Remodeling & Repair,72,0.2
+General Contractor,Interior construction contractor,57,0.1
+General Contractor,Kitchen remodeler,56,0.1
+General Contractor,Bathroom remodeler,37,0.1
+General Contractor,Altering & remodeling contractor,18,0.0
+General Contractor,Remodeler,17,0.0
+General Contractor,Bathroom remodeling,17,0.0
+General Contractor,Kitchen remodeling,16,0.0
+General Contractor,Modular home builder,14,0.0
+General Contractor,Bathroom Remodeling,8,0.0
+General Contractor,Log home builder,8,0.0
+General Contractor,Kitchen Remodeling,6,0.0
+General Contractor,Construction Company u00b7 Contractor,1,0.0
+General Contractor,Handyman u00b7 Construction company,1,0.0
+General Contractor,Construction company u00b7 Contractor,1,0.0
+General Contractor,Landscape company u00b7 Contractor u00b7 Construction company,1,0.0
+Gym,Gym,2023,32.2
+Gym,Martial arts school,800,12.7
+Gym,Personal trainer,671,10.7
+Gym,Fitness centre,573,9.1
+Gym,Yoga studio,468,7.4
+Gym,Physical Fitness Programme,434,6.9
+Gym,Pilates studio,286,4.5
+Gym,Boxing Gym,248,3.9
+Gym,Yoga,242,3.8
+Gym,Martial arts club,98,1.6
+Gym,Rock climbing gym,89,1.4
+Gym,Fitness trainers,67,1.1
+Gym,Gyms,65,1.0
+Gym,Pilates,61,1.0
+Gym,Physical Fitness Facilities & Fitness Trainers,50,0.8
+Gym,Muay Thai boxing gym,35,0.6
+Gym,Boxing gym,15,0.2
+Gym,Gym/Physical Fitness Center,12,0.2
+Gym,Interval Training Gyms,11,0.2
+Gym,Womens personal trainer,10,0.2
+Gym,Gym/Physical fitness centre,8,0.1
+Gym,Fitness trainer,5,0.1
+Gym,Fitness Trainer,5,0.1
+Gym,Fitness center,4,0.1
+Gym,Martial Arts School,4,0.1
+Gym,Circuit Training Gyms,2,0.0
+Gym,Physical fitness program,2,0.0
+Gym,Aerial fitness center,1,0.0
+Gym,Yoga Studio,1,0.0
+Gym,Chinese martial arts club,1,0.0
+HVAC Contractor,HVAC contractor,13147,37.2
+HVAC Contractor,Heating & Air Conditioning/HVAC,8185,23.1
+HVAC Contractor,Air conditioning contractor,5238,14.8
+HVAC Contractor,HVAC services,4837,13.7
+HVAC Contractor,Central Heating Service,2323,6.6
+HVAC Contractor,Air duct cleaning service,702,2.0
+HVAC Contractor,Air Duct Cleaning,332,0.9
+HVAC Contractor,Furnace repair service,314,0.9
+HVAC Contractor,Heating &amp; Air Conditioning/HVAC,129,0.4
+HVAC Contractor,Heating & Cooling Services,84,0.2
+HVAC Contractor,"Heating, Ventilating & Air Conditioning Service",41,0.1
+HVAC Contractor,"Heating, ventilating & air conditioning service",17,0.0
+HVAC Contractor,Air conditioning repair service,11,0.0
+HVAC Contractor,Heating contractor,10,0.0
+HVAC Contractor,Heating,4,0.0
+Hair Salon,Hairdresser,14698,37.5
+Hair Salon,Beauty Salon,10921,27.9
+Hair Salon,Hair salon,5587,14.3
+Hair Salon,Hair Salons,3004,7.7
+Hair Salon,Barber shop,2384,6.1
+Hair Salon,Hair Stylists,1443,3.7
+Hair Salon,Barber,370,0.9
+Hair Salon,Hair Salon,322,0.8
+Hair Salon,Barbers,170,0.4
+Hair Salon,Men's Hair Salons,70,0.2
+Hair Salon,Beauty Salons,54,0.1
+Hair Salon,Beauty salon,43,0.1
+Hair Salon,Kids Hair Salons,26,0.1
+Hair Salon,Hair stylist,26,0.1
+Hair Salon,Barber's,17,0.0
+Hair Salon,Barber Shop,12,0.0
+Hair Salon,Hair Stylist,12,0.0
+Hair Salon,Mobile hairdresser,3,0.0
+Hair Salon,Home hairdresser,1,0.0
+Hotel,Hotel,4242,69.2
+Hotel,Hotels,407,6.6
+Hotel,Bed & breakfast,382,6.2
+Hotel,Motel,314,5.1
+Hotel,Resort hotel,219,3.6
+Hotel,Hotels & Travel,131,2.1
+Hotel,Resort,96,1.6
+Hotel,Hostel,95,1.5
+Hotel,Inn,90,1.5
+Hotel,Lodging,47,0.8
+Hotel,Resorts,45,0.7
+Hotel,Bed & Breakfast,23,0.4
+Hotel,Hostels,15,0.2
+Hotel,Ski resort,9,0.1
+Hotel,Health resort,7,0.1
+Hotel,Hotel &amp; Travel,5,0.1
+Hotel,Ski Resorts,4,0.1
+Hotel,Youth hostel,1,0.0
+Hotel,Hotel resort,1,0.0
+Insurance Agent,Insurance agency,22522,70.3
+Insurance Agent,Insurance,1604,5.0
+Insurance Agent,Insurance broker,1598,5.0
+Insurance Agent,Car and Motor Insurance Agency,1465,4.6
+Insurance Agent,Health insurance agency,1376,4.3
+Insurance Agent,Home & Rental Insurance,658,2.1
+Insurance Agent,Life Insurance,444,1.4
+Insurance Agent,Auto Insurance,425,1.3
+Insurance Agent,Life Insurance Agency,420,1.3
+Insurance Agent,Insurance company,406,1.3
+Insurance Agent,Home Insurance Agency,350,1.1
+Insurance Agent,Health Insurance Offices,205,0.6
+Insurance Agent,Auto insurance,186,0.6
+Insurance Agent,Health insurance office,110,0.3
+Insurance Agent,Life insurance,103,0.3
+Insurance Agent,Dental insurance agency,53,0.2
+Insurance Agent,Insurance agent,22,0.1
+Insurance Agent,Home & rental insurance,22,0.1
+Insurance Agent,Income protection insurance agency,18,0.1
+Insurance Agent,Pet Insurance,7,0.0
+Insurance Agent,Motorcycle Insurance Agency,6,0.0
+Insurance Agent,Health Insurance,5,0.0
+Insurance Agent,Tenants Insurance Agency,4,0.0
+Insurance Agent,Auto insurance agency,4,0.0
+Insurance Agent,Auto & Home Insurance,3,0.0
+Insurance Agent,Insurance Broker,3,0.0
+Landscaper,Landscape Gardener,9542,36.7
+Landscaper,Landscaping,4312,16.6
+Landscaper,Landscape designer,2921,11.2
+Landscaper,Lawn care service,2488,9.6
+Landscaper,Tree service,1237,4.8
+Landscaper,Landscape architect,1213,4.7
+Landscaper,Tree Services,1018,3.9
+Landscaper,Lawn Services,937,3.6
+Landscaper,Irrigation,372,1.4
+Landscaper,Landscape Architects or Designers,244,0.9
+Landscaper,Landscaping Services,237,0.9
+Landscaper,Landscape lighting designer,223,0.9
+Landscaper,Gardener,212,0.8
+Landscaper,Landscape company,191,0.7
+Landscaper,Tree services,177,0.7
+Landscaper,Gardeners,169,0.6
+Landscaper,Landscape Company,140,0.5
+Landscaper,Lawn service,118,0.5
+Landscaper,Landscape Architects,93,0.4
+Landscaper,Tree Service,65,0.2
+Landscaper,Landscaper,53,0.2
+Landscaper,Arborist service,13,0.0
+Landscaper,Landscape Architect,12,0.0
+Landscaper,Lawn Service,8,0.0
+Landscaper,Arborist and tree surgeon,5,0.0
+Landscaper,Pond u00b7 Landscape Company u00b7 Deck & Patio Builder,1,0.0
+Landscaper,Landscape company u00b7 Gardener u00b7 Contractor,1,0.0
+Landscaper,Landscape company u00b7 Contractor u00b7 Construction company,1,0.0
+Landscaper,Designer u00b7 Landscape Company u00b7 Gardener,1,0.0
+Landscaper,Landscape Company u00b7 Gardener,1,0.0
+Landscaper,Pest control service u00b7 Landscape company,1,0.0
+Marketing Agency,Marketing agency,2264,37.4
+Marketing Agency,Advertising agency,944,15.6
+Marketing Agency,Marketing,867,14.3
+Marketing Agency,Internet marketing service,723,12.0
+Marketing Agency,Marketing consultant,589,9.7
+Marketing Agency,Public relations firm,232,3.8
+Marketing Agency,Advertising,216,3.6
+Marketing Agency,Public relations,54,0.9
+Marketing Agency,Branding agency,44,0.7
+Marketing Agency,Public Relations,37,0.6
+Marketing Agency,B2B Advertising,19,0.3
+Marketing Agency,Marketing Consultants,15,0.2
+Marketing Agency,Advertising service,14,0.2
+Marketing Agency,Business advertising,10,0.2
+Marketing Agency,Direct mail advertising,7,0.1
+Marketing Agency,Telemarketing service,4,0.1
+Marketing Agency,Marketing Agency,3,0.0
+Marketing Agency,Internet Marketing Service,2,0.0
+Marketing Agency,Advertising Agency,2,0.0
+Marketing Agency,Advertising/marketing,1,0.0
+Marketing Agency,Outdoor advertising,1,0.0
+Marketing Agency,Advertising/Marketing,1,0.0
+Medical Spa,Medical spa,10072,64.2
+Medical Spa,Skin care clinic,2407,15.3
+Medical Spa,Facial spa,1350,8.6
+Medical Spa,Medical Spas,1086,6.9
+Medical Spa,Laser hair removal service,339,2.2
+Medical Spa,Aestheticians,165,1.1
+Medical Spa,Laser Hair Removal,112,0.7
+Medical Spa,Aesthetician,93,0.6
+Medical Spa,Laser hair removal,59,0.4
+Medical Spa,Medical Spa,11,0.1
+Mortgage Broker,Mortgage lender,1036,39.1
+Mortgage Broker,Mortgage broker,566,21.4
+Mortgage Broker,Mortgage Brokers,492,18.6
+Mortgage Broker,Loan agency,356,13.4
+Mortgage Broker,Mortgage Lenders,188,7.1
+Mortgage Broker,Mortgage Broker,6,0.2
+Mortgage Broker,Loan Lending Companies,2,0.1
+Mortgage Broker,Mortgage brokers,1,0.0
+Mortgage Broker,Mortgage Lender,1,0.0
+Nurse,Nurse practitioner,275,53.9
+Nurse,Nursing agency,66,12.9
+Nurse,Skilled nursing,60,11.8
+Nurse,Nurse Practitioner,49,9.6
+Nurse,Skilled Nursing,42,8.2
+Nurse,Registered general nurse,17,3.3
+Nurse,Nursing association,1,0.2
+Optometrist,Optometrist,5276,63.2
+Optometrist,Eye Care Clinic,881,10.6
+Optometrist,Ophthalmologist,813,9.7
+Optometrist,Optician,520,6.2
+Optometrist,Ophthalmology Clinic,247,3.0
+Optometrist,Optometrists,229,2.7
+Optometrist,Eyewear & optician,149,1.8
+Optometrist,Ophthalmologists,118,1.4
+Optometrist,Eyewear & Opticians,70,0.8
+Optometrist,Paediatric Ophthalmologist,21,0.3
+Optometrist,Eye care clinic,17,0.2
+Optometrist,Optometry,5,0.1
+Optometrist,Eye care,1,0.0
+Optometrist,Ophthalmology,1,0.0
+Optometrist,Eyewear &amp; Optician,1,0.0
+Pest Control Company,Pest control service,5505,78.0
+Pest Control Company,Pest Control,1368,19.4
+Pest Control Company,Pest Control Services,137,1.9
+Pest Control Company,Pest Control Service,47,0.7
+Pest Control Company,Pest control service u00b7 Landscape company,1,0.0
+Pest Control Company,Home inspector u00b7 Pest control service,1,0.0
+Pest Control Company,Pest control service u00b7 Local service,1,0.0
+Pharmacist,Pharmacy,3120,99.2
+Pharmacist,Homeopathic pharmacy,14,0.4
+Pharmacist,Veterinary pharmacy,10,0.3
+Pharmacist,Pharmacy / Drugstore,1,0.0
+Physical Therapist,Physical Therapy,816,29.9
+Physical Therapist,Physical Therapy Clinic,676,24.8
+Physical Therapist,Physiotherapist,460,16.9
+Physical Therapist,Sports Medicine,188,6.9
+Physical Therapist,Physical therapy,157,5.8
+Physical Therapist,Sports Medicine Doctor,136,5.0
+Physical Therapist,Sports medicine clinic,91,3.3
+Physical Therapist,Occupational Therapy,71,2.6
+Physical Therapist,Occupational therapist,58,2.1
+Physical Therapist,Physical therapy clinic,20,0.7
+Physical Therapist,Sports medicine,16,0.6
+Physical Therapist,Occupational therapy,15,0.6
+Physical Therapist,Physical Therapy Centers,12,0.4
+Physical Therapist,Physical therapist,5,0.2
+Physical Therapist,Physical Therapist,4,0.1
+Physical Therapist,Physical rehabilitation center,2,0.1
+Plumber,Plumber,12937,54.3
+Plumber,Plumbing,9497,39.8
+Plumber,Water Heater Installation/Repair,521,2.2
+Plumber,Septic tank service,270,1.1
+Plumber,Septic Services,164,0.7
+Plumber,Plumbers,150,0.6
+Plumber,Drainage service,80,0.3
+Plumber,Septic services,64,0.3
+Plumber,Plumbing Service,60,0.3
+Plumber,Plumbing service,44,0.2
+Plumber,Water heater installation/repair,32,0.1
+Plumber,Septic Tanks & Systems,6,0.0
+Plumber,Septic Service,3,0.0
+Plumber,Water Heater Installation & Repair Service,1,0.0
+Plumber,Septic system service,1,0.0
+Plumber,Septic Tank Service,1,0.0
+Plumber,Plumbing Service u00b7 Water Heater Installation & Repair Service u00b7 Home Imp,1,0.0
+Property Manager,Property management company,3602,52.0
+Property Manager,Property Management,1544,22.3
+Property Manager,Apartment building,782,11.3
+Property Manager,Property management,710,10.2
+Property Manager,Furnished apartment building,79,1.1
+Property Manager,Short term apartment rental agency,57,0.8
+Property Manager,Homeowners association,41,0.6
+Property Manager,Apartment rental agency,41,0.6
+Property Manager,Property Management & Maintenance,31,0.4
+Property Manager,Apartment Rental Agency,26,0.4
+Property Manager,Holiday apartment rental,16,0.2
+Property Manager,Property Management Company,2,0.0
+Realtor,Estate Agent,18117,34.5
+Realtor,Estate agent,12834,24.5
+Realtor,Real Estate Agents,7954,15.2
+Realtor,Real estate agent,5393,10.3
+Realtor,Commercial property estate agent,3039,5.8
+Realtor,Real Estate Services,2115,4.0
+Realtor,Real Estate,710,1.4
+Realtor,Real estate service,453,0.9
+Realtor,Real Estate Agent,410,0.8
+Realtor,Commercial real estate,341,0.6
+Realtor,Commercial Real Estate,336,0.6
+Realtor,Real estate agency,303,0.6
+Realtor,Real Estate Agents & Brokers,164,0.3
+Realtor,Real estate,112,0.2
+Realtor,Industrial real estate agency,51,0.1
+Realtor,Real estate consultant,40,0.1
+Realtor,Real estate developer,28,0.1
+Realtor,Real Estate Service,22,0.0
+Realtor,Commercial real estate agency,16,0.0
+Realtor,Estate Agent Auctioneer,13,0.0
+Realtor,Estate Agents,8,0.0
+Realtor,Real Estate Company,3,0.0
+Realtor,Real estate agents,2,0.0
+Realtor,Real Estate Developer,2,0.0
+Realtor,Estate agent u00b7 Property,1,0.0
+Realtor,Commercial Real Estate Agency,1,0.0
+Restaurant,Restaurant,16150,29.7
+Restaurant,Mexican restaurant,3202,5.9
+Restaurant,Coffee shop,2959,5.4
+Restaurant,American restaurant,2850,5.2
+Restaurant,Italian restaurant,2602,4.8
+Restaurant,Cafe,2151,4.0
+Restaurant,Pizza restaurant,2035,3.7
+Restaurant,Bakery,1928,3.5
+Restaurant,Seafood restaurant,1118,2.1
+Restaurant,Bar & grill,1003,1.8
+Restaurant,Food Trucks,971,1.8
+Restaurant,Barbecue restaurant,938,1.7
+Restaurant,Indian restaurant,759,1.4
+Restaurant,Thai restaurant,711,1.3
+Restaurant,New American restaurant,691,1.3
+Restaurant,Restaurants,685,1.3
+Restaurant,Japanese restaurant,664,1.2
+Restaurant,Mediterranean restaurant,593,1.1
+Restaurant,Chinese restaurant,592,1.1
+Restaurant,Sushi restaurant,555,1.0
+Restaurant,Breakfast restaurant,508,0.9
+Restaurant,Hamburger restaurant,507,0.9
+Restaurant,Vegan restaurant,437,0.8
+Restaurant,French restaurant,423,0.8
+Restaurant,Vietnamese restaurant,378,0.7
+Restaurant,Taco restaurant,313,0.6
+Restaurant,Fine dining restaurant,299,0.5
+Restaurant,Fast food restaurant,287,0.5
+Restaurant,Health food restaurant,278,0.5
+Restaurant,Diner,274,0.5
+Restaurant,Greek restaurant,266,0.5
+Restaurant,Southern restaurant (US),259,0.5
+Restaurant,Brunch restaurant,245,0.5
+Restaurant,Korean restaurant,233,0.4
+Restaurant,Asian restaurant,228,0.4
+Restaurant,Asian fusion restaurant,227,0.4
+Restaurant,Chicken restaurant,226,0.4
+Restaurant,Soul food restaurant,207,0.4
+Restaurant,Cafes,183,0.3
+Restaurant,Ramen restaurant,169,0.3
+Restaurant,Food truck,166,0.3
+Restaurant,Hawaiian restaurant,165,0.3
+Restaurant,Latin American restaurant,158,0.3
+Restaurant,Cuban restaurant,152,0.3
+Restaurant,Family restaurant,138,0.3
+Restaurant,Middle Eastern restaurant,137,0.3
+Restaurant,Cajun restaurant,135,0.2
+Restaurant,Tex-Mex restaurant,132,0.2
+Restaurant,Filipino restaurant,122,0.2
+Restaurant,Spanish restaurant,121,0.2
+Restaurant,Peruvian restaurant,117,0.2
+Restaurant,Caribbean restaurant,114,0.2
+Restaurant,Jamaican restaurant,109,0.2
+Restaurant,Ethiopian restaurant,109,0.2
+Restaurant,Californian restaurant,102,0.2
+Restaurant,German restaurant,93,0.2
+Restaurant,Brazilian restaurant,90,0.2
+Restaurant,Chicken wings restaurant,90,0.2
+Restaurant,Hot dog restaurant,86,0.2
+Restaurant,Korean barbecue restaurant,86,0.2
+Restaurant,Vegetarian restaurant,84,0.2
+Restaurant,Puerto Rican restaurant,76,0.1
+Restaurant,Lebanese restaurant,72,0.1
+Restaurant,Halal restaurant,71,0.1
+Restaurant,Venezuelan restaurant,66,0.1
+Restaurant,Buffet restaurant,64,0.1
+Restaurant,Salvadoran restaurant,62,0.1
+Restaurant,Argentinian restaurant,61,0.1
+Restaurant,Creole restaurant,58,0.1
+Restaurant,Colombian restaurant,57,0.1
+Restaurant,Eclectic restaurant,57,0.1
+Restaurant,Persian restaurant,56,0.1
+Restaurant,European restaurant,51,0.1
+Restaurant,Kosher restaurant,51,0.1
+Restaurant,African restaurant,49,0.1
+Restaurant,Traditional American restaurant,47,0.1
+Restaurant,Oyster bar restaurant,47,0.1
+Restaurant,Turkish restaurant,44,0.1
+Restaurant,Tapas restaurant,43,0.1
+Restaurant,Dessert restaurant,42,0.1
+Restaurant,Cheesesteak restaurant,40,0.1
+Restaurant,Modern Indian restaurant,40,0.1
+Restaurant,Organic restaurant,40,0.1
+Restaurant,Modern French restaurant,38,0.1
+Restaurant,Authentic Japanese Restaurant,37,0.1
+Restaurant,Gluten-free restaurant,36,0.1
+Restaurant,Northern Italian restaurant,36,0.1
+Restaurant,Taiwanese restaurant,35,0.1
+Restaurant,Irish restaurant,34,0.1
+Restaurant,Catering,33,0.1
+Restaurant,West African restaurant,33,0.1
+Restaurant,Pakistani restaurant,32,0.1
+Restaurant,Fusion restaurant,30,0.1
+Restaurant,Pan-Asian restaurant,29,0.1
+Restaurant,Nepalese restaurant,28,0.1
+Restaurant,South Western restaurant (US),26,0.0
+Restaurant,Dominican restaurant,26,0.0
+Restaurant,South East Asian restaurant,25,0.0
+Restaurant,Southern Italian restaurant,24,0.0
+Restaurant,South American restaurant,24,0.0
+Restaurant,British restaurant,23,0.0
+Restaurant,Polish restaurant,22,0.0
+Restaurant,Hot pot restaurant,22,0.0
+Restaurant,Lunch restaurant,22,0.0
+Restaurant,Dumpling restaurant,22,0.0
+Restaurant,Pop-Up Restaurants,21,0.0
+Restaurant,Laotian restaurant,21,0.0
+Restaurant,Pho restaurant,21,0.0
+Restaurant,Israeli restaurant,21,0.0
+Restaurant,Moroccan restaurant,20,0.0
+Restaurant,Afghani restaurant,20,0.0
+Restaurant,Dim Sum restaurant,20,0.0
+Restaurant,Eastern European restaurant,19,0.0
+Restaurant,Portuguese restaurant,19,0.0
+Restaurant,Burmese restaurant,19,0.0
+Restaurant,Izakaya restaurant,18,0.0
+Restaurant,Nuevo Latino restaurant,18,0.0
+Restaurant,Soup restaurant,17,0.0
+Restaurant,Sichuan restaurant,17,0.0
+Restaurant,Small plates restaurant,17,0.0
+Restaurant,Burrito restaurant,16,0.0
+Restaurant,East African restaurant,16,0.0
+Restaurant,Pacific Northwest restaurant (US),16,0.0
+Restaurant,Modern European restaurant,15,0.0
+Restaurant,Honduran restaurant,15,0.0
+Restaurant,Crab restaurant,15,0.0
+Restaurant,Malaysian restaurant,15,0.0
+Restaurant,Indonesian restaurant,15,0.0
+Restaurant,Cantonese restaurant,14,0.0
+Restaurant,Gyro restaurant,14,0.0
+Restaurant,Belgian restaurant,14,0.0
+Restaurant,Cambodian restaurant,13,0.0
+Restaurant,Haitian restaurant,13,0.0
+Restaurant,Pancake restaurant,12,0.0
+Restaurant,Pan-Latin restaurant,12,0.0
+Restaurant,Georgian restaurant,11,0.0
+Restaurant,Teppanyaki restaurant,11,0.0
+Restaurant,Self-catering accommodation,10,0.0
+Restaurant,Mongolian barbecue restaurant,10,0.0
+Restaurant,Sicilian restaurant,9,0.0
+Restaurant,Po boy restaurant,9,0.0
+Restaurant,Bangladeshi restaurant,9,0.0
+Restaurant,Guatemalan restaurant,9,0.0
+Restaurant,Falafel restaurant,9,0.0
+Restaurant,Continental restaurant,9,0.0
+Restaurant,Native American restaurant,8,0.0
+Restaurant,Pacific Rim restaurant,8,0.0
+Restaurant,Basque restaurant,8,0.0
+Restaurant,Jewish restaurant,7,0.0
+Restaurant,Ecuadorian restaurant,7,0.0
+Restaurant,Chophouse restaurant,7,0.0
+Restaurant,Austrian restaurant,7,0.0
+Restaurant,Contemporary Louisiana restaurant,7,0.0
+Restaurant,Nicaraguan restaurant,7,0.0
+Restaurant,Russian restaurant,7,0.0
+Restaurant,Modern izakaya restaurant,7,0.0
+Restaurant,Shawarma restaurant,6,0.0
+Restaurant,Egyptian restaurant,6,0.0
+Restaurant,South Indian restaurant,6,0.0
+Restaurant,Singaporean restaurant,6,0.0
+Restaurant,Eritrean restaurant,6,0.0
+Restaurant,Shabu-shabu Restaurant,6,0.0
+Restaurant,Hungarian restaurant,6,0.0
+Restaurant,Southern Comfort Food Restaurant,6,0.0
+Restaurant,Ukrainian restaurant,6,0.0
+Restaurant,Sri Lankan restaurant,6,0.0
+Restaurant,Fondue restaurant,5,0.0
+Restaurant,Yakitori restaurant,5,0.0
+Restaurant,Burgers restaurant,5,0.0
+Restaurant,Oaxacan restaurant,5,0.0
+Restaurant,Tuscan restaurant,5,0.0
+Restaurant,Yakiniku restaurant,5,0.0
+Restaurant,Scandinavian restaurant,5,0.0
+Restaurant,Udon noodle restaurant,5,0.0
+Restaurant,Yemenite restaurant,5,0.0
+Restaurant,Japanese curry restaurant,5,0.0
+Restaurant,Conveyor belt sushi restaurant,5,0.0
+Restaurant,Serbian restaurant,5,0.0
+Restaurant,New England restaurant,5,0.0
+Restaurant,Chinese noodle restaurant,5,0.0
+Restaurant,Cafeteria,4,0.0
+Restaurant,Uzbeki restaurant,4,0.0
+Restaurant,Armenian restaurant,4,0.0
+Restaurant,Central American restaurant,4,0.0
+Restaurant,Australian restaurant,4,0.0
+Restaurant,Restaurant or cafe,4,0.0
+Restaurant,Floridian restaurant,4,0.0
+Restaurant,Mexican torta restaurant,4,0.0
+Restaurant,Hunan restaurant,4,0.0
+Restaurant,Hong Kong style fast food restaurant,4,0.0
+Restaurant,Delivery Chinese restaurant,4,0.0
+Restaurant,English restaurant,4,0.0
+Restaurant,Neapolitan restaurant,4,0.0
+Restaurant,Roman restaurant,4,0.0
+Restaurant,North Indian restaurant,4,0.0
+Restaurant,Chilean restaurant,3,0.0
+Restaurant,Polynesian restaurant,3,0.0
+Restaurant,Afghan restaurant,3,0.0
+Restaurant,Swedish restaurant,3,0.0
+Restaurant,Tonkatsu restaurant,3,0.0
+Restaurant,Western restaurant,3,0.0
+Restaurant,Syrian restaurant,3,0.0
+Restaurant,South African restaurant,3,0.0
+Restaurant,Romanian restaurant,3,0.0
+Restaurant,Danish restaurant,3,0.0
+Restaurant,Tunisian restaurant,2,0.0
+Restaurant,Mid-Atlantic restaurant (US),2,0.0
+Restaurant,New Zealand restaurant,2,0.0
+Restaurant,Food Truck,2,0.0
+Restaurant,Czech restaurant,2,0.0
+Restaurant,South Asian restaurant,2,0.0
+Restaurant,Latin American Restaurant,2,0.0
+Restaurant,French steak restaurant,2,0.0
+Restaurant,Kaiseki restaurant,2,0.0
+Restaurant,Traditional restaurant,2,0.0
+Restaurant,Breakfast & Brunch Restaurant,2,0.0
+Restaurant,Swiss restaurant,2,0.0
+Restaurant,Modern european restaurant,2,0.0
+Restaurant,Okonomiyaki restaurant,2,0.0
+Restaurant,Japanese sweets restaurant,2,0.0
+Restaurant,Raw food restaurant,2,0.0
+Restaurant,French haute cuisine restaurant,2,0.0
+Restaurant,Modern British restaurant,2,0.0
+Restaurant,Cajun & creole restaurant,2,0.0
+Restaurant,Shanghainese restaurant,2,0.0
+Restaurant,Breakfast & brunch restaurant,2,0.0
+Restaurant,Pennsylvania Dutch restaurant,2,0.0
+Restaurant,Health Food Restaurant,1,0.0
+Restaurant,Italian Restaurant,1,0.0
+Restaurant,Donburi restaurant,1,0.0
+Restaurant,Indian Restaurant,1,0.0
+Restaurant,Hoagie restaurant,1,0.0
+Restaurant,Macrobiotic restaurant,1,0.0
+Restaurant,Box lunch restaurant,1,0.0
+Restaurant,Arab restaurant,1,0.0
+Restaurant,Self service restaurant,1,0.0
+Restaurant,Punjabi restaurant,1,0.0
+Restaurant,Fish restaurant,1,0.0
+Restaurant,Restaurant u00b7 Mexican restaurant u00b7 Soul food restaurant,1,0.0
+Restaurant,Caribbean Restaurant,1,0.0
+Restaurant,Restaurant u00b7 Barbecue Restaurant u00b7 Bar,1,0.0
+Restaurant,Meat dish restaurant,1,0.0
+Restaurant,Burger Restaurant,1,0.0
+Restaurant,Paraguayan restaurant,1,0.0
+Restaurant,Country food restaurant,1,0.0
+Restaurant,Balinese restaurant,1,0.0
+Restaurant,Dim Sum Restaurant,1,0.0
+Restaurant,North African restaurant,1,0.0
+Restaurant,Coffee Shop,1,0.0
+Restaurant,Sushi Restaurant,1,0.0
+Restaurant,Tempura restaurant,1,0.0
+Restaurant,Provencal restaurant,1,0.0
+Restaurant,Tofu restaurant,1,0.0
+Restaurant,Seafood Restaurant,1,0.0
+Restaurant,Asturian restaurant,1,0.0
+Restaurant,Raclette restaurant,1,0.0
+Restaurant,Costa Rican restaurant,1,0.0
+Restaurant,Dance restaurant,1,0.0
+Restaurant,Tibetan restaurant,1,0.0
+Restaurant,Seafood donburi restaurant,1,0.0
+Restaurant,Sukiyaki and Shabu Shabu restaurant,1,0.0
+Restaurant,Brasserie restaurant,1,0.0
+Restaurant,Pozole restaurant,1,0.0
+Restaurant,Burger restaurant,1,0.0
+Restaurant,Doner kebab restaurant,1,0.0
+Restaurant,Turkish Restaurant,1,0.0
+Restaurant,Momo restaurant,1,0.0
+Restaurant,Uruguayan restaurant,1,0.0
+Restaurant,Catalan restaurant,1,0.0
+Restaurant,Mexican Restaurant,1,0.0
+Restaurant,Rice restaurant,1,0.0
+Restaurant,Chinese Restaurant,1,0.0
+Restaurant,North Eastern Indian restaurant,1,0.0
+Restaurant,Taco Restaurant,1,0.0
+Restaurant,Croatian restaurant,1,0.0
+Restaurant,$$ · Pizza restaurant,1,0.0
+Restaurant,Delivery Restaurant,1,0.0
+Restaurant,Cape Verdean restaurant,1,0.0
+Roofer,Roofing Service,16394,66.2
+Roofer,Roofing,5798,23.4
+Roofer,Gutter Services,943,3.8
+Roofer,Siding,496,2.0
+Roofer,Roofing & Siding Repair,292,1.2
+Roofer,Gutter Cleaning Service,261,1.1
+Roofer,Roofing contractor,238,1.0
+Roofer,Roof Inspectors,151,0.6
+Roofer,Gutter service,90,0.4
+Roofer,Roofing service,43,0.2
+Roofer,Gutter Service,13,0.1
+Roofer,Gutters & Downspouts Repair,12,0.0
+Roofer,Siding contractor,11,0.0
+Roofer,Gutter cleaning service,11,0.0
+Roofer,Solar energy company u00b7 Home improvement u00b7 Roofing service,1,0.0
+Roofer,Roofing Service u00b7 Home Improvement,1,0.0
+Roofer,Contractor u00b7 Roofing service u00b7 House painting,1,0.0
+Roofer,Roofing service u00b7 Home improvement,1,0.0
+Roofer,Roofing service u00b7 Gutter cleaning service u00b7 Home improvement,1,0.0
+Solar Installer,Solar energy company,1853,44.1
+Solar Installer,Solar Installation,1105,26.3
+Solar Installer,Solar installation,426,10.1
+Solar Installer,Solar energy contractor,299,7.1
+Solar Installer,Solar energy system service,265,6.3
+Solar Installer,Solar Energy,213,5.1
+Solar Installer,Solar Energy Service,12,0.3
+Solar Installer,Solar photovoltaic power plant,12,0.3
+Solar Installer,Solar energy service,8,0.2
+Solar Installer,Solar Energy Company,5,0.1
+Solar Installer,Solar panel maintenance service,2,0.0
+Solar Installer,Instalación solar,1,0.0
+Solar Installer,Electrician u00b7 Solar energy company,1,0.0
+Solar Installer,Solar energy company u00b7 Home improvement u00b7 Roofing service,1,0.0
+Trucking Company,Trucking company,1711,46.1
+Trucking Company,Transportation service,465,12.5
+Trucking Company,Junk Removal & Hauling,321,8.7
+Trucking Company,Logistics service,312,8.4
+Trucking Company,Freight Forwarding Service,231,6.2
+Trucking Company,Freight & cargo service,177,4.8
+Trucking Company,Courier service,146,3.9
+Trucking Company,Couriers & Delivery Services,126,3.4
+Trucking Company,Freight forwarding service,48,1.3
+Trucking Company,Junk removal service,47,1.3
+Trucking Company,Courier & delivery services,30,0.8
+Trucking Company,Junk removal & hauling,27,0.7
+Trucking Company,Logistics,16,0.4
+Trucking Company,Freight forwarding agency,16,0.4
+Trucking Company,Refrigerated transport service,16,0.4
+Trucking Company,Cargo & Freight Services,7,0.2
+Trucking Company,Junk Removal &amp; Hauling,4,0.1
+Trucking Company,Cargo and freight company,2,0.1
+Trucking Company,Cargo & Freight Company,2,0.1
+Trucking Company,Transport service,2,0.1
+Trucking Company,Motor freight trucking,1,0.0
+Trucking Company,Cargo & freight company,1,0.0
+Trucking Company,Transportation Service,1,0.0
+Veterinarian,Veterinarian,1038,68.1
+Veterinarian,Animal hospital,367,24.1
+Veterinarian,Veterinarians,56,3.7
+Veterinarian,Veterinary care,42,2.8
+Veterinarian,Emergency veterinarian service,21,1.4
+Wedding Planner,Wedding planner,319,21.8
+Wedding Planner,Event management company,285,19.5
+Wedding Planner,Wedding venue,226,15.5
+Wedding Planner,Wedding Planning,223,15.3
+Wedding Planner,Wedding service,144,9.8
+Wedding Planner,Event planner,77,5.3
+Wedding Planner,Party planner,76,5.2
+Wedding Planner,Wedding planning,58,4.0
+Wedding Planner,Wedding chapel,37,2.5
+Wedding Planner,Wedding Chapels,7,0.5
+Wedding Planner,Event Planner,3,0.2
+Wedding Planner,Wedding Services,3,0.2
+Wedding Planner,Wedding Planning Service,2,0.1
+Wedding Planner,Wedding Chapel,2,0.1

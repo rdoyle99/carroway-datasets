@@ -1,0 +1,21 @@
+step,count,note
+"Logged emails, all dates",1675247,"Every document in the sent-email log, read on 23 September 2026"
+Logged emails with no send date,358,Excluded
+Logged emails sent after 22 September 2026,7570,Excluded
+"Logged emails, 1 October 2025 to 5 January 2026",435,In scope; the log holds few emails before 6 January 2026
+"Logged emails, 6 January to 22 September 2026",1666884,In scope
+Logged emails in scope,1667319,1 October 2025 to 22 September 2026
+Emails to test and internal addresses,444580,"Excluded, 26.7% of logged emails in scope: addresses with 100 or more logged emails, or addresses that are themselves sending mailboxes"
+Prospect sends analyzed,1222739,Emails to every other address
+Prospect sends with no workspace recorded,1970,"Counted as sends, not counted as a workspace"
+Workspaces with prospect sends in scope,54,"Client accounts, including the operator's own program"
+"Workspaces with prospect sends, May to August 2026",42,Complete-log months
+Replies received in scope,39575,"Every reply record, 1 October 2025 to 22 September 2026"
+Replies from test and internal addresses,1125,Excluded
+Replies analyzed,38450,Prospect replies
+Replies analyzed that link to a logged email,17116,An earlier logged email from the same workspace to the replying address
+Replies analyzed with no linked logged email,21334,Counted in monthly rates; left out of position and same-workspace rates
+Human replies received May to August 2026,3497,Complete-log months
+Human replies received May to August 2026 that link to a logged email,2847,81.4% of human replies in those months
+Positive replies received May to August 2026,1298,Complete-log months
+Positive replies received May to August 2026 that link to a logged email,1063,81.9% of positive replies in those months

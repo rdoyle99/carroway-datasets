@@ -1,0 +1,41 @@
+sample_no,ad_id,issue_date,source,placement,has_tracking_url,stored_evidence_text,verdict
+1,36492,2026-09-17,llm,primary,false,"Today’s bet is brought to you by Span , which tracks engineering effort and AI spending and connects them to software outcomes.",ad for the brand
+2,20074,2026-09-01,llm,primary,false,In partnership with Metaview,ad for the brand
+3,34761,2026-09-23,llm,primary,false,In partnership with Greenfield Robotics' growth story.,unclear
+4,34079,2026-09-23,regex,secondary,true,In partnership with,ad for the brand
+5,28462,2026-09-02,llm,primary,false,presented by AO2 Skin,ad for the brand
+6,30979,2026-09-16,llm,primary,false,In partnership with What does a $120k hire actually cost you?,ad for the brand
+7,26084,2026-09-10,llm,secondary,false,Partner with Mission Media →,not an ad
+8,33998,2026-09-27,both,secondary,true,In partnership with,ad for the brand
+9,29125,2026-09-08,llm,primary,false,Today’s Letter Is Brought To You By Figure!,ad for the brand
+10,31488,2026-09-22,llm,primary,false,PUBLISHED IN PARTNERSHIP WITH: ✨ ALLIUM ✨,ad for the brand
+11,32141,2026-09-24,llm,primary,false,TOGETHER WITH GRANOLA Be The Person Who Remembers Everything,ad for the brand
+12,33186,2026-09-22,llm,primary,false,From Our Sponsor: How to find your wasted Amazon ad spend without leaving Claude,ad for the brand
+13,27459,2026-09-06,regex,secondary,true,"THIS ISSUE IS SPONSORED BY Surfshark That “Safe” Link Might Not Be Safe. Scammers only need one click. Surfshark scam protection helps detect suspicious links, text messages, and websites before they ","ad, credited to a different brand"
+14,33462,2026-09-28,regex,secondary,true,"together with our sponsor ➤ Naturally Relieve Any Type of Bunion In A Matter Of Days. TreatMedy Bunion Fix is a doctor-developed at-home device that corrects toe alignment, eases bunion pain, and help","ad, credited to a different brand"
+15,31640,2026-09-08,regex,secondary,true,In partnership with,ad for the brand
+16,34244,2026-09-01,both,primary,true,brought to you by Redo,ad for the brand
+17,30717,2026-09-15,llm,primary,false,"Bleacher Nation is proud to partner with Ankin Law , where injury law is made personal.",ad for the brand
+18,30935,2026-09-04,llm,secondary,false,"This Edition of the Marketing Minds Newsletter is Sponsored by: AI Insights. Real Growth. Higher GMV, Better Profits.",ad for the brand
+19,37182,2026-09-29,llm,secondary,false,SPONSORED BY LTN,ad for the brand
+20,27120,2026-09-03,llm,primary,false,"Brought to you by East Trade Winds , Profit10™ Framework , and WebIndexer .",ad for the brand
+21,35797,2026-09-28,regex,secondary,true,Sponsored by,ad for the brand
+22,36895,2026-09-28,regex,secondary,true,In partnership with,ad for the brand
+23,27624,2026-09-13,llm,secondary,false,"A WORD FROM OUR SPONSOR, MASTERS OF TRIVIA",ad for the brand
+24,28997,2026-09-23,regex,secondary,true,In partnership with,ad for the brand
+25,30362,2026-09-22,llm,primary,false,Sponsored by: GenHealth.ai,ad for the brand
+26,34661,2026-09-25,llm,primary,false,SPONSORED BY DIREXION,ad for the brand
+27,32789,2026-09-21,regex,secondary,true,"In partnership with Hi Fellow Investors,",ad for the brand
+28,36209,2026-09-29,llm,primary,false,ATP Is Presented by Twilio : Twilio is the secure and scalable platform to build amazing customer engagement,ad for the brand
+29,36004,2026-09-17,llm,primary,false,PRESENTED BY CAPLINK X PE 150,ad for the brand
+30,36651,2026-09-15,llm,primary,false,"Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.",ad for the brand
+31,26446,2026-09-08,llm,primary,false,I wanted to quickly introduce you to today’s sponsor Gracia AI.,ad for the brand
+32,34222,2026-09-03,both,secondary,true,"Sponsored by Homebase The AI-native investor portal for real estate syndicators. We automate the waterfalls, distributions, K-1s, and LP updates that used to take your team days.",ad for the brand
+33,28994,2026-09-06,regex,secondary,true,sponsored by Stanley Ok this is objectively super cool… Stanley,ad for the brand
+34,33508,2026-09-26,regex,secondary,true,"together with our sponsor ➤ Most Americans think eating sweets for breakfast is unhealthy … But according to Stanford researchers, there s one delicious “dessert” food that Costa Ricans in the famous ",ad for the brand
+35,31754,2026-09-22,regex,primary,true,"Sponsored message: Panorama Natural Burial At Panorama Natural Burial , we believe caring for the deceased can be simple, meaningful, and deeply connected to the natural world. As a natural burial gro",ad for the brand
+36,31167,2026-09-16,both,primary,true,"sponsored by Cookiebot . Most website owners think they handled privacy two or three years ago. They put up a cookie banner, checked the box, and moved on. And I'm going to show you today why that ass",ad for the brand
+37,29717,2026-09-17,llm,secondary,false,TOGETHER WITH CRUSOE,ad for the brand
+38,28712,2026-09-22,llm,primary,false,"Sponsored agents and an AI-native Ads Manager (OpenAI, September 16).",not an ad
+39,29147,2026-09-14,llm,secondary,false,Check out this week’s sponsors: Made In Cookware: Visit madein.cc/dinnerplan to unlock your discount,ad for the brand
+40,31108,2026-09-05,regex,secondary,true,In partnership with,ad for the brand

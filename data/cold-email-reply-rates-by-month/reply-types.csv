@@ -1,0 +1,8 @@
+reply_type,group,replies,share_of_replies_pct
+Auto-replies and out-of-office notices,automated,10633,66.1
+Bounce and delivery-error notices,automated,303,1.9
+"Human, negative",human,1968,12.2
+"Human, positive",human,1298,8.1
+"Human, wrong person or other",human,231,1.4
+Later messages in a conversation already under way,other,1407,8.7
+"Empty, spam, test, warm-up and internal messages",other,250,1.6

@@ -1,0 +1,5 @@
+group,send_months,workspaces,sends,linked_human,linked_positive,linked_human_rate_pct,linked_positive_rate_pct,workspaces_with_lower_human_rate,workspaces_with_lower_positive_rate
+Same workspaces,May to Jun 2026,14,219109,969,403,0.44,0.18,,
+Same workspaces,Jul to Aug 2026,14,317490,1179,487,0.37,0.15,8,9
+All other workspaces,May to Jun 2026,14,36358,175,61,0.48,0.17,,
+All other workspaces,Jul to Aug 2026,20,162379,535,115,0.33,0.07,,

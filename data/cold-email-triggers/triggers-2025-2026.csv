@@ -1,0 +1,12 @@
+trigger,plays,workspaces,sends,positives,positive_per_send_pct,positives_per_1000_sends,lift_vs_baseline,single_client_majority
+Newly hired executive,22,19,70423,321,0.5,4.6,2.9,yes
+Follower of a competitor's company page,6,5,14706,47,0.3,3.2,2.0,no
+Lookalike of named target accounts,22,14,31921,94,0.3,2.9,1.9,no
+Custom play (free-form targeting),64,25,194564,537,0.3,2.8,1.7,no
+Funding,12,9,44982,87,0.2,1.9,1.2,no
+Firmographic list (baseline),148,43,482443,767,0.2,1.6,1.0,no
+Lookalike of current customers,24,12,40791,46,0.1,1.1,0.7,no
+Hiring (job posts),19,13,57458,56,0.1,1.0,0.6,no
+Third-party intent data,8,8,12157,11,0.1,0.9,0.6,no
+Competitor named in job posts,3,3,1960,1,0.1,0.5,0.3,no
+Running ads,3,3,3316,1,0.0,0.3,0.2,no

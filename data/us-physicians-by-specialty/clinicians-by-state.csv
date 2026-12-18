@@ -1,0 +1,1630 @@
+specialty,state,clinicians,share_pct,rank_in_field
+Cardiologists,CA,2663,8.9,1
+Cardiologists,NY,2525,8.5,2
+Cardiologists,FL,2251,7.5,3
+Cardiologists,TX,2112,7.1,4
+Cardiologists,PA,1417,4.7,5
+Cardiologists,IL,1210,4.1,6
+Cardiologists,NJ,1205,4.0,7
+Cardiologists,OH,1158,3.9,8
+Cardiologists,MA,935,3.1,9
+Cardiologists,NC,934,3.1,10
+Cardiologists,MI,910,3.0,11
+Cardiologists,GA,899,3.0,12
+Cardiologists,VA,738,2.5,13
+Cardiologists,IN,690,2.3,14
+Cardiologists,MN,652,2.2,15
+Cardiologists,AZ,636,2.1,16
+Cardiologists,TN,571,1.9,17
+Cardiologists,WA,528,1.8,18
+Cardiologists,MD,527,1.8,19
+Cardiologists,WI,504,1.7,20
+Cardiologists,CT,475,1.6,21
+Cardiologists,MO,442,1.5,22
+Cardiologists,CO,424,1.4,23
+Cardiologists,LA,413,1.4,24
+Cardiologists,SC,401,1.3,25
+Cardiologists,KY,378,1.3,26
+Cardiologists,AL,360,1.2,27
+Cardiologists,KS,326,1.1,28
+Cardiologists,OR,294,1.0,29
+Cardiologists,OK,289,1.0,30
+Cardiologists,IA,275,0.9,31
+Cardiologists,PR,268,0.9,32
+Cardiologists,AR,218,0.7,33
+Cardiologists,MS,218,0.7,34
+Cardiologists,NV,191,0.6,35
+Cardiologists,DC,177,0.6,36
+Cardiologists,UT,169,0.6,37
+Cardiologists,ME,158,0.5,38
+Cardiologists,NH,142,0.5,39
+Cardiologists,WV,140,0.5,40
+Cardiologists,DE,132,0.4,41
+Cardiologists,ID,127,0.4,42
+Cardiologists,NM,125,0.4,43
+Cardiologists,NE,120,0.4,44
+Cardiologists,MT,113,0.4,45
+Cardiologists,HI,99,0.3,46
+Cardiologists,RI,89,0.3,47
+Cardiologists,ND,52,0.2,48
+Cardiologists,VT,49,0.2,49
+Cardiologists,AK,40,0.1,50
+Cardiologists,SD,37,0.1,51
+Cardiologists,WY,27,0.1,52
+Cardiologists,GU,9,0.0,53
+Cardiologists,VI,5,0.0,54
+Dermatologists,CA,1882,13.8,1
+Dermatologists,FL,1073,7.9,2
+Dermatologists,TX,1063,7.8,3
+Dermatologists,NY,1049,7.7,4
+Dermatologists,PA,519,3.8,5
+Dermatologists,MA,508,3.7,6
+Dermatologists,IL,481,3.5,7
+Dermatologists,OH,431,3.2,8
+Dermatologists,NC,426,3.1,9
+Dermatologists,NJ,381,2.8,10
+Dermatologists,MI,343,2.5,11
+Dermatologists,GA,339,2.5,12
+Dermatologists,VA,336,2.5,13
+Dermatologists,AZ,314,2.3,14
+Dermatologists,WA,298,2.2,15
+Dermatologists,MN,297,2.2,16
+Dermatologists,MD,290,2.1,17
+Dermatologists,CO,278,2.0,18
+Dermatologists,WI,223,1.6,19
+Dermatologists,TN,209,1.5,20
+Dermatologists,MO,204,1.5,21
+Dermatologists,LA,201,1.5,22
+Dermatologists,CT,195,1.4,23
+Dermatologists,IN,186,1.4,24
+Dermatologists,OR,182,1.3,25
+Dermatologists,AL,163,1.2,26
+Dermatologists,SC,156,1.1,27
+Dermatologists,UT,153,1.1,28
+Dermatologists,KY,121,0.9,29
+Dermatologists,OK,103,0.8,30
+Dermatologists,IA,92,0.7,31
+Dermatologists,PR,87,0.6,32
+Dermatologists,KS,80,0.6,33
+Dermatologists,HI,77,0.6,34
+Dermatologists,NV,74,0.5,35
+Dermatologists,MS,72,0.5,36
+Dermatologists,AR,71,0.5,37
+Dermatologists,NH,68,0.5,38
+Dermatologists,DC,65,0.5,39
+Dermatologists,ID,60,0.4,40
+Dermatologists,NE,55,0.4,41
+Dermatologists,ME,53,0.4,42
+Dermatologists,RI,50,0.4,43
+Dermatologists,MT,44,0.3,44
+Dermatologists,SD,44,0.3,45
+Dermatologists,NM,42,0.3,46
+Dermatologists,DE,40,0.3,47
+Dermatologists,WV,32,0.2,48
+Dermatologists,ND,29,0.2,49
+Dermatologists,VT,24,0.2,50
+Dermatologists,AK,23,0.2,51
+Dermatologists,WY,10,0.1,52
+Dermatologists,VI,2,0.0,53
+Dermatologists,GU,1,0.0,54
+Oncologists,CA,1793,10.5,1
+Oncologists,NY,1423,8.3,2
+Oncologists,TX,1309,7.6,3
+Oncologists,FL,1188,6.9,4
+Oncologists,MA,739,4.3,5
+Oncologists,PA,719,4.2,6
+Oncologists,IL,695,4.1,7
+Oncologists,OH,640,3.7,8
+Oncologists,NC,598,3.5,9
+Oncologists,NJ,538,3.1,10
+Oncologists,WA,444,2.6,11
+Oncologists,GA,432,2.5,12
+Oncologists,MI,398,2.3,13
+Oncologists,VA,383,2.2,14
+Oncologists,MN,372,2.2,15
+Oncologists,TN,342,2.0,16
+Oncologists,AZ,338,2.0,17
+Oncologists,MD,329,1.9,18
+Oncologists,IN,322,1.9,19
+Oncologists,WI,320,1.9,20
+Oncologists,MO,311,1.8,21
+Oncologists,CO,304,1.8,22
+Oncologists,CT,252,1.5,23
+Oncologists,OR,231,1.3,24
+Oncologists,AL,212,1.2,25
+Oncologists,SC,196,1.1,26
+Oncologists,KY,195,1.1,27
+Oncologists,LA,190,1.1,28
+Oncologists,UT,140,0.8,29
+Oncologists,KS,135,0.8,30
+Oncologists,IA,132,0.8,31
+Oncologists,OK,127,0.7,32
+Oncologists,DC,119,0.7,33
+Oncologists,AR,109,0.6,34
+Oncologists,MS,107,0.6,35
+Oncologists,PR,101,0.6,36
+Oncologists,NV,88,0.5,37
+Oncologists,WV,88,0.5,38
+Oncologists,ME,85,0.5,39
+Oncologists,NM,85,0.5,40
+Oncologists,NE,78,0.5,41
+Oncologists,NH,76,0.4,42
+Oncologists,RI,74,0.4,43
+Oncologists,HI,63,0.4,44
+Oncologists,MT,63,0.4,45
+Oncologists,ID,55,0.3,46
+Oncologists,DE,47,0.3,47
+Oncologists,SD,41,0.2,48
+Oncologists,ND,38,0.2,49
+Oncologists,VT,36,0.2,50
+Oncologists,AK,31,0.2,51
+Oncologists,WY,15,0.1,52
+Oncologists,GU,3,0.0,53
+Oncologists,VI,3,0.0,54
+Oncologists,MP,1,0.0,55
+Neurologists,CA,2059,11.0,1
+Neurologists,NY,1560,8.3,2
+Neurologists,FL,1198,6.4,3
+Neurologists,TX,1198,6.4,4
+Neurologists,PA,895,4.8,5
+Neurologists,IL,773,4.1,6
+Neurologists,MA,760,4.0,7
+Neurologists,OH,746,4.0,8
+Neurologists,NC,602,3.2,9
+Neurologists,MI,578,3.1,10
+Neurologists,NJ,569,3.0,11
+Neurologists,GA,499,2.7,12
+Neurologists,MN,451,2.4,13
+Neurologists,VA,404,2.2,14
+Neurologists,MD,398,2.1,15
+Neurologists,WA,381,2.0,16
+Neurologists,AZ,375,2.0,17
+Neurologists,TN,352,1.9,18
+Neurologists,IN,342,1.8,19
+Neurologists,WI,332,1.8,20
+Neurologists,CT,323,1.7,21
+Neurologists,CO,321,1.7,22
+Neurologists,MO,312,1.7,23
+Neurologists,KY,292,1.6,24
+Neurologists,AL,261,1.4,25
+Neurologists,SC,228,1.2,26
+Neurologists,LA,218,1.2,27
+Neurologists,OR,218,1.2,28
+Neurologists,OK,172,0.9,29
+Neurologists,UT,160,0.9,30
+Neurologists,KS,144,0.8,31
+Neurologists,WV,118,0.6,32
+Neurologists,IA,115,0.6,33
+Neurologists,PR,108,0.6,34
+Neurologists,AR,107,0.6,35
+Neurologists,DC,106,0.6,36
+Neurologists,NH,105,0.6,37
+Neurologists,NV,100,0.5,38
+Neurologists,MS,97,0.5,39
+Neurologists,NM,91,0.5,40
+Neurologists,NE,89,0.5,41
+Neurologists,RI,79,0.4,42
+Neurologists,DE,75,0.4,43
+Neurologists,ME,74,0.4,44
+Neurologists,ND,62,0.3,45
+Neurologists,HI,60,0.3,46
+Neurologists,ID,60,0.3,47
+Neurologists,SD,56,0.3,48
+Neurologists,MT,53,0.3,49
+Neurologists,VT,46,0.2,50
+Neurologists,AK,31,0.2,51
+Neurologists,WY,14,0.1,52
+Neurologists,GU,5,0.0,53
+Neurologists,VI,3,0.0,54
+Urologists,CA,1156,11.2,1
+Urologists,NY,826,8.0,2
+Urologists,FL,754,7.3,3
+Urologists,TX,695,6.7,4
+Urologists,PA,443,4.3,5
+Urologists,IL,381,3.7,6
+Urologists,OH,368,3.6,7
+Urologists,NC,363,3.5,8
+Urologists,NJ,327,3.2,9
+Urologists,GA,307,3.0,10
+Urologists,MI,304,2.9,11
+Urologists,MA,271,2.6,12
+Urologists,VA,238,2.3,13
+Urologists,WA,229,2.2,14
+Urologists,IN,227,2.2,15
+Urologists,MN,214,2.1,16
+Urologists,MD,211,2.0,17
+Urologists,AZ,196,1.9,18
+Urologists,WI,185,1.8,19
+Urologists,CO,180,1.7,20
+Urologists,TN,169,1.6,21
+Urologists,SC,166,1.6,22
+Urologists,LA,155,1.5,23
+Urologists,AL,153,1.5,24
+Urologists,OR,146,1.4,25
+Urologists,CT,143,1.4,26
+Urologists,MO,134,1.3,27
+Urologists,KY,124,1.2,28
+Urologists,KS,108,1.0,29
+Urologists,IA,104,1.0,30
+Urologists,OK,91,0.9,31
+Urologists,PR,87,0.8,32
+Urologists,UT,87,0.8,33
+Urologists,AR,71,0.7,34
+Urologists,MS,71,0.7,35
+Urologists,ME,56,0.5,36
+Urologists,WV,53,0.5,37
+Urologists,NH,50,0.5,38
+Urologists,NV,50,0.5,39
+Urologists,NM,49,0.5,40
+Urologists,ID,45,0.4,41
+Urologists,NE,44,0.4,42
+Urologists,HI,42,0.4,43
+Urologists,MT,39,0.4,44
+Urologists,DC,37,0.4,45
+Urologists,RI,36,0.3,46
+Urologists,DE,30,0.3,47
+Urologists,ND,29,0.3,48
+Urologists,SD,29,0.3,49
+Urologists,AK,23,0.2,50
+Urologists,VT,23,0.2,51
+Urologists,WY,15,0.1,52
+Urologists,GU,4,0.0,53
+Urologists,VI,3,0.0,54
+General surgeons,CA,2329,9.9,1
+General surgeons,TX,1670,7.1,2
+General surgeons,NY,1506,6.4,3
+General surgeons,FL,1342,5.7,4
+General surgeons,PA,1029,4.4,5
+General surgeons,OH,890,3.8,6
+General surgeons,IL,859,3.6,7
+General surgeons,NC,849,3.6,8
+General surgeons,GA,770,3.3,9
+General surgeons,MI,742,3.1,10
+General surgeons,NJ,601,2.5,11
+General surgeons,VA,566,2.4,12
+General surgeons,MA,562,2.4,13
+General surgeons,TN,545,2.3,14
+General surgeons,WI,520,2.2,15
+General surgeons,WA,517,2.2,16
+General surgeons,MN,512,2.2,17
+General surgeons,AZ,509,2.2,18
+General surgeons,IN,506,2.1,19
+General surgeons,CO,472,2.0,20
+General surgeons,MO,435,1.8,21
+General surgeons,MD,423,1.8,22
+General surgeons,OR,369,1.6,23
+General surgeons,SC,361,1.5,24
+General surgeons,AL,359,1.5,25
+General surgeons,LA,349,1.5,26
+General surgeons,KY,333,1.4,27
+General surgeons,CT,296,1.3,28
+General surgeons,OK,247,1.0,29
+General surgeons,IA,241,1.0,30
+General surgeons,KS,205,0.9,31
+General surgeons,AR,203,0.9,32
+General surgeons,UT,183,0.8,33
+General surgeons,WV,182,0.8,34
+General surgeons,MS,176,0.7,35
+General surgeons,NV,172,0.7,36
+General surgeons,NM,167,0.7,37
+General surgeons,PR,155,0.7,38
+General surgeons,NH,154,0.7,39
+General surgeons,ME,145,0.6,40
+General surgeons,NE,144,0.6,41
+General surgeons,DC,143,0.6,42
+General surgeons,ID,138,0.6,43
+General surgeons,MT,110,0.5,44
+General surgeons,HI,99,0.4,45
+General surgeons,DE,90,0.4,46
+General surgeons,AK,83,0.4,47
+General surgeons,ND,78,0.3,48
+General surgeons,SD,78,0.3,49
+General surgeons,VT,67,0.3,50
+General surgeons,RI,64,0.3,51
+General surgeons,WY,54,0.2,52
+General surgeons,GU,11,0.0,53
+General surgeons,VI,8,0.0,54
+General surgeons,MP,4,0.0,55
+Orthopedic surgeons,CA,2566,10.2,1
+Orthopedic surgeons,TX,1718,6.8,2
+Orthopedic surgeons,FL,1619,6.4,3
+Orthopedic surgeons,NY,1432,5.7,4
+Orthopedic surgeons,PA,1106,4.4,5
+Orthopedic surgeons,IL,947,3.8,6
+Orthopedic surgeons,OH,905,3.6,7
+Orthopedic surgeons,NC,859,3.4,8
+Orthopedic surgeons,GA,753,3.0,9
+Orthopedic surgeons,NJ,748,3.0,10
+Orthopedic surgeons,MI,739,2.9,11
+Orthopedic surgeons,MA,685,2.7,12
+Orthopedic surgeons,MN,617,2.5,13
+Orthopedic surgeons,IN,562,2.2,14
+Orthopedic surgeons,MD,558,2.2,15
+Orthopedic surgeons,VA,553,2.2,16
+Orthopedic surgeons,CO,541,2.1,17
+Orthopedic surgeons,AZ,540,2.1,18
+Orthopedic surgeons,WA,531,2.1,19
+Orthopedic surgeons,WI,495,2.0,20
+Orthopedic surgeons,TN,465,1.8,21
+Orthopedic surgeons,MO,456,1.8,22
+Orthopedic surgeons,SC,407,1.6,23
+Orthopedic surgeons,CT,396,1.6,24
+Orthopedic surgeons,AL,364,1.4,25
+Orthopedic surgeons,LA,352,1.4,26
+Orthopedic surgeons,KY,333,1.3,27
+Orthopedic surgeons,OR,331,1.3,28
+Orthopedic surgeons,IA,285,1.1,29
+Orthopedic surgeons,OK,282,1.1,30
+Orthopedic surgeons,UT,257,1.0,31
+Orthopedic surgeons,MS,237,0.9,32
+Orthopedic surgeons,KS,236,0.9,33
+Orthopedic surgeons,AR,208,0.8,34
+Orthopedic surgeons,ID,201,0.8,35
+Orthopedic surgeons,NV,193,0.8,36
+Orthopedic surgeons,NH,162,0.6,37
+Orthopedic surgeons,NE,156,0.6,38
+Orthopedic surgeons,ME,154,0.6,39
+Orthopedic surgeons,NM,139,0.6,40
+Orthopedic surgeons,MT,127,0.5,41
+Orthopedic surgeons,WV,127,0.5,42
+Orthopedic surgeons,PR,120,0.5,43
+Orthopedic surgeons,SD,98,0.4,44
+Orthopedic surgeons,AK,97,0.4,45
+Orthopedic surgeons,HI,92,0.4,46
+Orthopedic surgeons,RI,92,0.4,47
+Orthopedic surgeons,DC,75,0.3,48
+Orthopedic surgeons,WY,68,0.3,49
+Orthopedic surgeons,DE,65,0.3,50
+Orthopedic surgeons,VT,58,0.2,51
+Orthopedic surgeons,ND,56,0.2,52
+Orthopedic surgeons,GU,7,0.0,53
+Orthopedic surgeons,VI,2,0.0,54
+Orthopedic surgeons,MP,1,0.0,55
+Plastic surgeons,CA,570,12.0,1
+Plastic surgeons,TX,399,8.4,2
+Plastic surgeons,NY,383,8.1,3
+Plastic surgeons,FL,342,7.2,4
+Plastic surgeons,PA,212,4.5,5
+Plastic surgeons,OH,182,3.8,6
+Plastic surgeons,NJ,173,3.7,7
+Plastic surgeons,IL,167,3.5,8
+Plastic surgeons,GA,136,2.9,9
+Plastic surgeons,MI,133,2.8,10
+Plastic surgeons,MA,130,2.7,11
+Plastic surgeons,VA,128,2.7,12
+Plastic surgeons,NC,122,2.6,13
+Plastic surgeons,MD,116,2.4,14
+Plastic surgeons,MN,93,2.0,15
+Plastic surgeons,AZ,92,1.9,16
+Plastic surgeons,TN,92,1.9,17
+Plastic surgeons,WA,82,1.7,18
+Plastic surgeons,MO,77,1.6,19
+Plastic surgeons,SC,77,1.6,20
+Plastic surgeons,WI,76,1.6,21
+Plastic surgeons,CO,75,1.6,22
+Plastic surgeons,IN,73,1.5,23
+Plastic surgeons,CT,72,1.5,24
+Plastic surgeons,KS,63,1.3,25
+Plastic surgeons,LA,56,1.2,26
+Plastic surgeons,OR,53,1.1,27
+Plastic surgeons,AL,52,1.1,28
+Plastic surgeons,KY,50,1.1,29
+Plastic surgeons,UT,50,1.1,30
+Plastic surgeons,MS,42,0.9,31
+Plastic surgeons,IA,38,0.8,32
+Plastic surgeons,NE,27,0.6,33
+Plastic surgeons,AR,26,0.5,34
+Plastic surgeons,DC,26,0.5,35
+Plastic surgeons,DE,24,0.5,36
+Plastic surgeons,WV,22,0.5,37
+Plastic surgeons,ID,20,0.4,38
+Plastic surgeons,NV,20,0.4,39
+Plastic surgeons,OK,20,0.4,40
+Plastic surgeons,HI,17,0.4,41
+Plastic surgeons,RI,17,0.4,42
+Plastic surgeons,ND,15,0.3,43
+Plastic surgeons,ME,14,0.3,44
+Plastic surgeons,NH,14,0.3,45
+Plastic surgeons,NM,14,0.3,46
+Plastic surgeons,PR,14,0.3,47
+Plastic surgeons,MT,12,0.3,48
+Plastic surgeons,SD,12,0.3,49
+Plastic surgeons,AK,7,0.1,50
+Plastic surgeons,VT,7,0.1,51
+Plastic surgeons,VI,2,0.0,52
+Plastic surgeons,WY,1,0.0,53
+Pediatricians,CA,1318,10.1,1
+Pediatricians,TX,1282,9.8,2
+Pediatricians,NY,901,6.9,3
+Pediatricians,OH,639,4.9,4
+Pediatricians,FL,596,4.6,5
+Pediatricians,MA,498,3.8,6
+Pediatricians,IL,497,3.8,7
+Pediatricians,NC,493,3.8,8
+Pediatricians,PA,478,3.7,9
+Pediatricians,MI,439,3.4,10
+Pediatricians,NJ,415,3.2,11
+Pediatricians,MN,352,2.7,12
+Pediatricians,WA,320,2.4,13
+Pediatricians,GA,296,2.3,14
+Pediatricians,MO,281,2.1,15
+Pediatricians,TN,277,2.1,16
+Pediatricians,MD,259,2.0,17
+Pediatricians,LA,220,1.7,18
+Pediatricians,KY,214,1.6,19
+Pediatricians,CT,206,1.6,20
+Pediatricians,VA,202,1.5,21
+Pediatricians,IN,201,1.5,22
+Pediatricians,UT,199,1.5,23
+Pediatricians,WI,195,1.5,24
+Pediatricians,SC,190,1.5,25
+Pediatricians,AZ,185,1.4,26
+Pediatricians,OR,180,1.4,27
+Pediatricians,AR,160,1.2,28
+Pediatricians,DC,142,1.1,29
+Pediatricians,AL,140,1.1,30
+Pediatricians,OK,108,0.8,31
+Pediatricians,CO,102,0.8,32
+Pediatricians,MS,91,0.7,33
+Pediatricians,ME,89,0.7,34
+Pediatricians,WV,87,0.7,35
+Pediatricians,KS,86,0.7,36
+Pediatricians,NM,85,0.6,37
+Pediatricians,IA,75,0.6,38
+Pediatricians,RI,69,0.5,39
+Pediatricians,SD,68,0.5,40
+Pediatricians,NE,62,0.5,41
+Pediatricians,NH,53,0.4,42
+Pediatricians,NV,51,0.4,43
+Pediatricians,ID,42,0.3,44
+Pediatricians,DE,39,0.3,45
+Pediatricians,MT,38,0.3,46
+Pediatricians,ND,33,0.3,47
+Pediatricians,HI,32,0.2,48
+Pediatricians,AK,31,0.2,49
+Pediatricians,VT,31,0.2,50
+Pediatricians,PR,19,0.1,51
+Pediatricians,WY,17,0.1,52
+Pediatricians,GU,4,0.0,53
+Pediatricians,MP,4,0.0,54
+Pediatricians,AS,2,0.0,55
+Anesthesiologists,CA,5745,12.7,1
+Anesthesiologists,NY,3725,8.2,2
+Anesthesiologists,TX,3702,8.2,3
+Anesthesiologists,FL,2741,6.1,4
+Anesthesiologists,PA,1806,4.0,5
+Anesthesiologists,IL,1763,3.9,6
+Anesthesiologists,NJ,1572,3.5,7
+Anesthesiologists,OH,1559,3.4,8
+Anesthesiologists,MA,1516,3.3,9
+Anesthesiologists,MI,1198,2.6,10
+Anesthesiologists,WA,1156,2.6,11
+Anesthesiologists,NC,1154,2.5,12
+Anesthesiologists,IN,1152,2.5,13
+Anesthesiologists,GA,1113,2.5,14
+Anesthesiologists,AZ,1066,2.4,15
+Anesthesiologists,VA,980,2.2,16
+Anesthesiologists,MD,952,2.1,17
+Anesthesiologists,CO,940,2.1,18
+Anesthesiologists,WI,884,2.0,19
+Anesthesiologists,MN,777,1.7,20
+Anesthesiologists,TN,700,1.5,21
+Anesthesiologists,MO,688,1.5,22
+Anesthesiologists,OR,688,1.5,23
+Anesthesiologists,SC,618,1.4,24
+Anesthesiologists,CT,600,1.3,25
+Anesthesiologists,AL,508,1.1,26
+Anesthesiologists,UT,491,1.1,27
+Anesthesiologists,LA,461,1.0,28
+Anesthesiologists,KY,441,1.0,29
+Anesthesiologists,OK,423,0.9,30
+Anesthesiologists,IA,407,0.9,31
+Anesthesiologists,NV,380,0.8,32
+Anesthesiologists,KS,309,0.7,33
+Anesthesiologists,AR,252,0.6,34
+Anesthesiologists,NE,245,0.5,35
+Anesthesiologists,DC,232,0.5,36
+Anesthesiologists,NH,232,0.5,37
+Anesthesiologists,MT,229,0.5,38
+Anesthesiologists,ME,214,0.5,39
+Anesthesiologists,WV,200,0.4,40
+Anesthesiologists,MS,198,0.4,41
+Anesthesiologists,HI,187,0.4,42
+Anesthesiologists,NM,146,0.3,43
+Anesthesiologists,AK,118,0.3,44
+Anesthesiologists,DE,115,0.3,45
+Anesthesiologists,PR,108,0.2,46
+Anesthesiologists,ID,106,0.2,47
+Anesthesiologists,RI,103,0.2,48
+Anesthesiologists,VT,102,0.2,49
+Anesthesiologists,ND,87,0.2,50
+Anesthesiologists,SD,86,0.2,51
+Anesthesiologists,WY,70,0.2,52
+Anesthesiologists,GU,8,0.0,53
+Anesthesiologists,VI,6,0.0,54
+Anesthesiologists,AS,1,0.0,55
+Anesthesiologists,MP,1,0.0,56
+Gastroenterologists,CA,1614,10.1,1
+Gastroenterologists,NY,1421,8.9,2
+Gastroenterologists,FL,1179,7.4,3
+Gastroenterologists,TX,1174,7.3,4
+Gastroenterologists,PA,780,4.9,5
+Gastroenterologists,IL,675,4.2,6
+Gastroenterologists,OH,621,3.9,7
+Gastroenterologists,NJ,617,3.9,8
+Gastroenterologists,MA,539,3.4,9
+Gastroenterologists,NC,521,3.3,10
+Gastroenterologists,GA,418,2.6,11
+Gastroenterologists,VA,406,2.5,12
+Gastroenterologists,MI,377,2.4,13
+Gastroenterologists,WA,348,2.2,14
+Gastroenterologists,MN,341,2.1,15
+Gastroenterologists,AZ,318,2.0,16
+Gastroenterologists,MD,311,1.9,17
+Gastroenterologists,IN,296,1.8,18
+Gastroenterologists,MO,277,1.7,19
+Gastroenterologists,CT,276,1.7,20
+Gastroenterologists,CO,265,1.7,21
+Gastroenterologists,WI,260,1.6,22
+Gastroenterologists,TN,240,1.5,23
+Gastroenterologists,LA,210,1.3,24
+Gastroenterologists,SC,208,1.3,25
+Gastroenterologists,OR,193,1.2,26
+Gastroenterologists,KY,183,1.1,27
+Gastroenterologists,AL,177,1.1,28
+Gastroenterologists,PR,170,1.1,29
+Gastroenterologists,UT,112,0.7,30
+Gastroenterologists,OK,104,0.6,31
+Gastroenterologists,DC,101,0.6,32
+Gastroenterologists,KS,99,0.6,33
+Gastroenterologists,AR,98,0.6,34
+Gastroenterologists,IA,98,0.6,35
+Gastroenterologists,MS,96,0.6,36
+Gastroenterologists,NH,86,0.5,37
+Gastroenterologists,NV,85,0.5,38
+Gastroenterologists,NE,77,0.5,39
+Gastroenterologists,NM,76,0.5,40
+Gastroenterologists,ME,74,0.5,41
+Gastroenterologists,ID,68,0.4,42
+Gastroenterologists,HI,65,0.4,43
+Gastroenterologists,WV,64,0.4,44
+Gastroenterologists,RI,62,0.4,45
+Gastroenterologists,MT,61,0.4,46
+Gastroenterologists,DE,53,0.3,47
+Gastroenterologists,SD,36,0.2,48
+Gastroenterologists,ND,32,0.2,49
+Gastroenterologists,VT,22,0.1,50
+Gastroenterologists,AK,20,0.1,51
+Gastroenterologists,WY,10,0.1,52
+Gastroenterologists,GU,2,0.0,53
+Gastroenterologists,VI,2,0.0,54
+Neurosurgeons,CA,588,10.2,1
+Neurosurgeons,TX,464,8.1,2
+Neurosurgeons,FL,436,7.6,3
+Neurosurgeons,NY,383,6.6,4
+Neurosurgeons,PA,285,4.9,5
+Neurosurgeons,OH,205,3.6,6
+Neurosurgeons,IL,201,3.5,7
+Neurosurgeons,MI,187,3.2,8
+Neurosurgeons,NJ,157,2.7,9
+Neurosurgeons,NC,156,2.7,10
+Neurosurgeons,GA,150,2.6,11
+Neurosurgeons,MA,139,2.4,12
+Neurosurgeons,AZ,127,2.2,13
+Neurosurgeons,MO,126,2.2,14
+Neurosurgeons,MN,124,2.2,15
+Neurosurgeons,WA,124,2.2,16
+Neurosurgeons,VA,122,2.1,17
+Neurosurgeons,CO,118,2.0,18
+Neurosurgeons,IN,108,1.9,19
+Neurosurgeons,TN,108,1.9,20
+Neurosurgeons,WI,100,1.7,21
+Neurosurgeons,MD,97,1.7,22
+Neurosurgeons,OR,89,1.5,23
+Neurosurgeons,LA,87,1.5,24
+Neurosurgeons,SC,83,1.4,25
+Neurosurgeons,AL,81,1.4,26
+Neurosurgeons,KY,81,1.4,27
+Neurosurgeons,CT,79,1.4,28
+Neurosurgeons,OK,68,1.2,29
+Neurosurgeons,AR,65,1.1,30
+Neurosurgeons,MS,58,1.0,31
+Neurosurgeons,KS,52,0.9,32
+Neurosurgeons,UT,49,0.9,33
+Neurosurgeons,IA,40,0.7,34
+Neurosurgeons,ID,39,0.7,35
+Neurosurgeons,NE,39,0.7,36
+Neurosurgeons,WV,33,0.6,37
+Neurosurgeons,MT,31,0.5,38
+Neurosurgeons,DC,28,0.5,39
+Neurosurgeons,PR,27,0.5,40
+Neurosurgeons,RI,27,0.5,41
+Neurosurgeons,ND,25,0.4,42
+Neurosurgeons,NH,25,0.4,43
+Neurosurgeons,NM,24,0.4,44
+Neurosurgeons,NV,22,0.4,45
+Neurosurgeons,ME,21,0.4,46
+Neurosurgeons,SD,19,0.3,47
+Neurosurgeons,HI,18,0.3,48
+Neurosurgeons,AK,16,0.3,49
+Neurosurgeons,DE,11,0.2,50
+Neurosurgeons,WY,9,0.2,51
+Neurosurgeons,VT,6,0.1,52
+Neurosurgeons,GU,4,0.1,53
+Ophthalmologists,CA,2469,13.4,1
+Ophthalmologists,NY,1481,8.1,2
+Ophthalmologists,FL,1275,6.9,3
+Ophthalmologists,TX,1256,6.8,4
+Ophthalmologists,PA,801,4.4,5
+Ophthalmologists,IL,716,3.9,6
+Ophthalmologists,MI,630,3.4,7
+Ophthalmologists,NJ,592,3.2,8
+Ophthalmologists,MA,589,3.2,9
+Ophthalmologists,OH,584,3.2,10
+Ophthalmologists,NC,563,3.1,11
+Ophthalmologists,MD,468,2.5,12
+Ophthalmologists,GA,467,2.5,13
+Ophthalmologists,VA,436,2.4,14
+Ophthalmologists,WA,357,1.9,15
+Ophthalmologists,MN,348,1.9,16
+Ophthalmologists,CO,318,1.7,17
+Ophthalmologists,AZ,295,1.6,18
+Ophthalmologists,TN,287,1.6,19
+Ophthalmologists,OR,285,1.6,20
+Ophthalmologists,WI,279,1.5,21
+Ophthalmologists,SC,269,1.5,22
+Ophthalmologists,LA,260,1.4,23
+Ophthalmologists,MO,259,1.4,24
+Ophthalmologists,IN,250,1.4,25
+Ophthalmologists,CT,240,1.3,26
+Ophthalmologists,AL,209,1.1,27
+Ophthalmologists,KY,206,1.1,28
+Ophthalmologists,PR,204,1.1,29
+Ophthalmologists,UT,184,1.0,30
+Ophthalmologists,IA,162,0.9,31
+Ophthalmologists,OK,155,0.8,32
+Ophthalmologists,KS,128,0.7,33
+Ophthalmologists,NV,126,0.7,34
+Ophthalmologists,AR,119,0.6,35
+Ophthalmologists,MS,118,0.6,36
+Ophthalmologists,DC,105,0.6,37
+Ophthalmologists,HI,105,0.6,38
+Ophthalmologists,ID,84,0.5,39
+Ophthalmologists,DE,77,0.4,40
+Ophthalmologists,NE,77,0.4,41
+Ophthalmologists,NM,77,0.4,42
+Ophthalmologists,ME,73,0.4,43
+Ophthalmologists,NH,72,0.4,44
+Ophthalmologists,WV,63,0.3,45
+Ophthalmologists,MT,54,0.3,46
+Ophthalmologists,RI,53,0.3,47
+Ophthalmologists,VT,34,0.2,48
+Ophthalmologists,AK,33,0.2,49
+Ophthalmologists,SD,33,0.2,50
+Ophthalmologists,ND,26,0.1,51
+Ophthalmologists,VI,12,0.1,52
+Ophthalmologists,WY,10,0.1,53
+Ophthalmologists,GU,6,0.0,54
+Ophthalmologists,MP,1,0.0,55
+Otolaryngologists (ENT),CA,1209,12.1,1
+Otolaryngologists (ENT),NY,737,7.4,2
+Otolaryngologists (ENT),TX,710,7.1,3
+Otolaryngologists (ENT),FL,612,6.1,4
+Otolaryngologists (ENT),PA,402,4.0,5
+Otolaryngologists (ENT),OH,371,3.7,6
+Otolaryngologists (ENT),IL,359,3.6,7
+Otolaryngologists (ENT),NC,331,3.3,8
+Otolaryngologists (ENT),NJ,319,3.2,9
+Otolaryngologists (ENT),GA,312,3.1,10
+Otolaryngologists (ENT),MA,283,2.8,11
+Otolaryngologists (ENT),MI,283,2.8,12
+Otolaryngologists (ENT),WA,238,2.4,13
+Otolaryngologists (ENT),MD,223,2.2,14
+Otolaryngologists (ENT),IN,216,2.2,15
+Otolaryngologists (ENT),MN,213,2.1,16
+Otolaryngologists (ENT),VA,211,2.1,17
+Otolaryngologists (ENT),CO,197,2.0,18
+Otolaryngologists (ENT),LA,187,1.9,19
+Otolaryngologists (ENT),AZ,174,1.7,20
+Otolaryngologists (ENT),TN,169,1.7,21
+Otolaryngologists (ENT),MO,168,1.7,22
+Otolaryngologists (ENT),WI,166,1.7,23
+Otolaryngologists (ENT),SC,154,1.5,24
+Otolaryngologists (ENT),AL,148,1.5,25
+Otolaryngologists (ENT),OR,135,1.4,26
+Otolaryngologists (ENT),CT,126,1.3,27
+Otolaryngologists (ENT),KY,106,1.1,28
+Otolaryngologists (ENT),UT,103,1.0,29
+Otolaryngologists (ENT),IA,102,1.0,30
+Otolaryngologists (ENT),OK,93,0.9,31
+Otolaryngologists (ENT),KS,92,0.9,32
+Otolaryngologists (ENT),MS,73,0.7,33
+Otolaryngologists (ENT),AR,71,0.7,34
+Otolaryngologists (ENT),NE,68,0.7,35
+Otolaryngologists (ENT),PR,59,0.6,36
+Otolaryngologists (ENT),ID,52,0.5,37
+Otolaryngologists (ENT),NV,46,0.5,38
+Otolaryngologists (ENT),DC,44,0.4,39
+Otolaryngologists (ENT),ME,43,0.4,40
+Otolaryngologists (ENT),WV,42,0.4,41
+Otolaryngologists (ENT),HI,40,0.4,42
+Otolaryngologists (ENT),MT,40,0.4,43
+Otolaryngologists (ENT),NM,40,0.4,44
+Otolaryngologists (ENT),NH,36,0.4,45
+Otolaryngologists (ENT),SD,35,0.4,46
+Otolaryngologists (ENT),ND,33,0.3,47
+Otolaryngologists (ENT),AK,31,0.3,48
+Otolaryngologists (ENT),RI,29,0.3,49
+Otolaryngologists (ENT),DE,25,0.3,50
+Otolaryngologists (ENT),VT,19,0.2,51
+Otolaryngologists (ENT),WY,16,0.2,52
+Otolaryngologists (ENT),MP,2,0.0,53
+Otolaryngologists (ENT),GU,1,0.0,54
+Otolaryngologists (ENT),VI,1,0.0,55
+Psychiatrists,CA,4020,14.0,1
+Psychiatrists,NY,2893,10.1,2
+Psychiatrists,TX,1572,5.5,3
+Psychiatrists,MA,1434,5.0,4
+Psychiatrists,FL,1431,5.0,5
+Psychiatrists,PA,1379,4.8,6
+Psychiatrists,IL,1046,3.6,7
+Psychiatrists,MI,973,3.4,8
+Psychiatrists,NJ,934,3.3,9
+Psychiatrists,OH,889,3.1,10
+Psychiatrists,NC,838,2.9,11
+Psychiatrists,VA,692,2.4,12
+Psychiatrists,GA,623,2.2,13
+Psychiatrists,MD,599,2.1,14
+Psychiatrists,MN,589,2.1,15
+Psychiatrists,CT,587,2.0,16
+Psychiatrists,WI,520,1.8,17
+Psychiatrists,MO,517,1.8,18
+Psychiatrists,AZ,499,1.7,19
+Psychiatrists,WA,488,1.7,20
+Psychiatrists,SC,421,1.5,21
+Psychiatrists,CO,415,1.4,22
+Psychiatrists,IN,382,1.3,23
+Psychiatrists,TN,355,1.2,24
+Psychiatrists,OR,348,1.2,25
+Psychiatrists,LA,311,1.1,26
+Psychiatrists,AL,296,1.0,27
+Psychiatrists,KY,254,0.9,28
+Psychiatrists,IA,252,0.9,29
+Psychiatrists,OK,252,0.9,30
+Psychiatrists,UT,203,0.7,31
+Psychiatrists,AR,190,0.7,32
+Psychiatrists,RI,189,0.7,33
+Psychiatrists,KS,174,0.6,34
+Psychiatrists,ME,174,0.6,35
+Psychiatrists,NV,174,0.6,36
+Psychiatrists,DC,171,0.6,37
+Psychiatrists,WV,157,0.5,38
+Psychiatrists,NH,156,0.5,39
+Psychiatrists,NM,153,0.5,40
+Psychiatrists,PR,142,0.5,41
+Psychiatrists,HI,133,0.5,42
+Psychiatrists,NE,133,0.5,43
+Psychiatrists,VT,126,0.4,44
+Psychiatrists,ID,100,0.3,45
+Psychiatrists,MS,98,0.3,46
+Psychiatrists,AK,93,0.3,47
+Psychiatrists,DE,92,0.3,48
+Psychiatrists,MT,87,0.3,49
+Psychiatrists,ND,78,0.3,50
+Psychiatrists,SD,63,0.2,51
+Psychiatrists,WY,25,0.1,52
+Psychiatrists,MP,3,0.0,53
+Psychiatrists,VI,2,0.0,54
+Psychiatrists,GU,1,0.0,55
+Radiologists,CA,4442,11.7,1
+Radiologists,FL,2960,7.8,2
+Radiologists,TX,2603,6.8,3
+Radiologists,NY,2527,6.6,4
+Radiologists,PA,1738,4.6,5
+Radiologists,IL,1467,3.9,6
+Radiologists,MA,1374,3.6,7
+Radiologists,NJ,1253,3.3,8
+Radiologists,OH,1220,3.2,9
+Radiologists,NC,1163,3.1,10
+Radiologists,MI,1088,2.9,11
+Radiologists,GA,1073,2.8,12
+Radiologists,MN,956,2.5,13
+Radiologists,WA,877,2.3,14
+Radiologists,AZ,869,2.3,15
+Radiologists,VA,840,2.2,16
+Radiologists,WI,777,2.0,17
+Radiologists,CO,743,2.0,18
+Radiologists,IN,727,1.9,19
+Radiologists,MO,668,1.8,20
+Radiologists,MD,636,1.7,21
+Radiologists,CT,628,1.7,22
+Radiologists,TN,618,1.6,23
+Radiologists,SC,491,1.3,24
+Radiologists,KY,486,1.3,25
+Radiologists,LA,485,1.3,26
+Radiologists,OR,462,1.2,27
+Radiologists,AL,444,1.2,28
+Radiologists,UT,345,0.9,29
+Radiologists,AR,328,0.9,30
+Radiologists,OK,326,0.9,31
+Radiologists,KS,288,0.8,32
+Radiologists,IA,284,0.7,33
+Radiologists,DC,281,0.7,34
+Radiologists,PR,232,0.6,35
+Radiologists,MS,230,0.6,36
+Radiologists,NV,225,0.6,37
+Radiologists,HI,204,0.5,38
+Radiologists,DE,184,0.5,39
+Radiologists,NE,177,0.5,40
+Radiologists,ID,176,0.5,41
+Radiologists,NM,158,0.4,42
+Radiologists,NH,156,0.4,43
+Radiologists,MT,140,0.4,44
+Radiologists,ME,124,0.3,45
+Radiologists,WV,115,0.3,46
+Radiologists,AK,98,0.3,47
+Radiologists,ND,98,0.3,48
+Radiologists,SD,93,0.2,49
+Radiologists,VT,70,0.2,50
+Radiologists,RI,40,0.1,51
+Radiologists,WY,24,0.1,52
+Radiologists,GU,20,0.1,53
+Radiologists,VI,5,0.0,54
+Radiologists,MP,3,0.0,55
+Radiologists,AS,1,0.0,56
+Emergency physicians,CA,5749,12.5,1
+Emergency physicians,TX,3092,6.7,2
+Emergency physicians,NY,2865,6.2,3
+Emergency physicians,FL,2720,5.9,4
+Emergency physicians,PA,1829,4.0,5
+Emergency physicians,IL,1769,3.8,6
+Emergency physicians,OH,1683,3.7,7
+Emergency physicians,MI,1613,3.5,8
+Emergency physicians,NC,1460,3.2,9
+Emergency physicians,MA,1282,2.8,10
+Emergency physicians,GA,1263,2.7,11
+Emergency physicians,NJ,1246,2.7,12
+Emergency physicians,IN,1177,2.6,13
+Emergency physicians,WA,1163,2.5,14
+Emergency physicians,AZ,1056,2.3,15
+Emergency physicians,VA,1049,2.3,16
+Emergency physicians,CO,948,2.1,17
+Emergency physicians,TN,895,1.9,18
+Emergency physicians,WI,890,1.9,19
+Emergency physicians,MN,869,1.9,20
+Emergency physicians,MO,807,1.8,21
+Emergency physicians,SC,784,1.7,22
+Emergency physicians,LA,739,1.6,23
+Emergency physicians,OR,647,1.4,24
+Emergency physicians,CT,599,1.3,25
+Emergency physicians,MD,599,1.3,26
+Emergency physicians,KY,570,1.2,27
+Emergency physicians,OK,516,1.1,28
+Emergency physicians,AL,515,1.1,29
+Emergency physicians,UT,492,1.1,30
+Emergency physicians,NV,392,0.9,31
+Emergency physicians,MS,371,0.8,32
+Emergency physicians,ME,360,0.8,33
+Emergency physicians,NM,348,0.8,34
+Emergency physicians,KS,340,0.7,35
+Emergency physicians,AR,335,0.7,36
+Emergency physicians,IA,321,0.7,37
+Emergency physicians,WV,288,0.6,38
+Emergency physicians,HI,277,0.6,39
+Emergency physicians,ID,254,0.6,40
+Emergency physicians,NH,251,0.5,41
+Emergency physicians,RI,198,0.4,42
+Emergency physicians,MT,187,0.4,43
+Emergency physicians,DC,185,0.4,44
+Emergency physicians,NE,179,0.4,45
+Emergency physicians,DE,165,0.4,46
+Emergency physicians,VT,161,0.3,47
+Emergency physicians,AK,154,0.3,48
+Emergency physicians,WY,94,0.2,49
+Emergency physicians,SD,76,0.2,50
+Emergency physicians,ND,70,0.2,51
+Emergency physicians,PR,47,0.1,52
+Emergency physicians,GU,40,0.1,53
+Emergency physicians,VI,18,0.0,54
+Emergency physicians,MP,6,0.0,55
+Emergency physicians,AS,1,0.0,56
+OB/GYNs,CA,3579,10.4,1
+OB/GYNs,NY,2485,7.2,2
+OB/GYNs,TX,2480,7.2,3
+OB/GYNs,FL,2120,6.1,4
+OB/GYNs,PA,1429,4.1,5
+OB/GYNs,IL,1388,4.0,6
+OB/GYNs,OH,1318,3.8,7
+OB/GYNs,NC,1260,3.7,8
+OB/GYNs,NJ,1206,3.5,9
+OB/GYNs,MI,1123,3.3,10
+OB/GYNs,GA,1072,3.1,11
+OB/GYNs,MA,968,2.8,12
+OB/GYNs,VA,827,2.4,13
+OB/GYNs,MD,784,2.3,14
+OB/GYNs,IN,702,2.0,15
+OB/GYNs,MN,702,2.0,16
+OB/GYNs,WA,681,2.0,17
+OB/GYNs,TN,659,1.9,18
+OB/GYNs,MO,612,1.8,19
+OB/GYNs,CT,608,1.8,20
+OB/GYNs,CO,607,1.8,21
+OB/GYNs,SC,583,1.7,22
+OB/GYNs,WI,581,1.7,23
+OB/GYNs,AZ,565,1.6,24
+OB/GYNs,LA,511,1.5,25
+OB/GYNs,OR,480,1.4,26
+OB/GYNs,AL,445,1.3,27
+OB/GYNs,KY,437,1.3,28
+OB/GYNs,OK,319,0.9,29
+OB/GYNs,UT,285,0.8,30
+OB/GYNs,IA,272,0.8,31
+OB/GYNs,MS,266,0.8,32
+OB/GYNs,KS,259,0.8,33
+OB/GYNs,NV,248,0.7,34
+OB/GYNs,PR,245,0.7,35
+OB/GYNs,AR,242,0.7,36
+OB/GYNs,DC,204,0.6,37
+OB/GYNs,NM,194,0.6,38
+OB/GYNs,NE,186,0.5,39
+OB/GYNs,HI,181,0.5,40
+OB/GYNs,NH,162,0.5,41
+OB/GYNs,ME,157,0.5,42
+OB/GYNs,ID,153,0.4,43
+OB/GYNs,WV,144,0.4,44
+OB/GYNs,RI,142,0.4,45
+OB/GYNs,MT,116,0.3,46
+OB/GYNs,DE,108,0.3,47
+OB/GYNs,AK,98,0.3,48
+OB/GYNs,SD,96,0.3,49
+OB/GYNs,VT,87,0.3,50
+OB/GYNs,ND,70,0.2,51
+OB/GYNs,WY,48,0.1,52
+OB/GYNs,GU,8,0.0,53
+OB/GYNs,VI,7,0.0,54
+OB/GYNs,MP,4,0.0,55
+OB/GYNs,AS,1,0.0,56
+Pulmonologists,CA,1027,8.8,1
+Pulmonologists,NY,851,7.3,2
+Pulmonologists,FL,767,6.5,3
+Pulmonologists,TX,737,6.3,4
+Pulmonologists,PA,579,4.9,5
+Pulmonologists,OH,554,4.7,6
+Pulmonologists,IL,459,3.9,7
+Pulmonologists,MA,446,3.8,8
+Pulmonologists,NJ,397,3.4,9
+Pulmonologists,NC,386,3.3,10
+Pulmonologists,MI,370,3.2,11
+Pulmonologists,GA,333,2.8,12
+Pulmonologists,IN,299,2.5,13
+Pulmonologists,VA,272,2.3,14
+Pulmonologists,WA,256,2.2,15
+Pulmonologists,TN,250,2.1,16
+Pulmonologists,MN,241,2.1,17
+Pulmonologists,CO,227,1.9,18
+Pulmonologists,CT,217,1.8,19
+Pulmonologists,MO,213,1.8,20
+Pulmonologists,AZ,205,1.7,21
+Pulmonologists,MD,202,1.7,22
+Pulmonologists,WI,196,1.7,23
+Pulmonologists,AL,174,1.5,24
+Pulmonologists,SC,172,1.5,25
+Pulmonologists,LA,171,1.5,26
+Pulmonologists,KY,158,1.3,27
+Pulmonologists,IA,129,1.1,28
+Pulmonologists,OR,129,1.1,29
+Pulmonologists,KS,117,1.0,30
+Pulmonologists,PR,114,1.0,31
+Pulmonologists,OK,107,0.9,32
+Pulmonologists,UT,86,0.7,33
+Pulmonologists,MS,84,0.7,34
+Pulmonologists,AR,80,0.7,35
+Pulmonologists,WV,75,0.6,36
+Pulmonologists,NH,64,0.5,37
+Pulmonologists,ID,59,0.5,38
+Pulmonologists,NV,58,0.5,39
+Pulmonologists,DC,50,0.4,40
+Pulmonologists,NE,50,0.4,41
+Pulmonologists,NM,49,0.4,42
+Pulmonologists,RI,49,0.4,43
+Pulmonologists,DE,47,0.4,44
+Pulmonologists,ME,46,0.4,45
+Pulmonologists,MT,40,0.3,46
+Pulmonologists,HI,35,0.3,47
+Pulmonologists,SD,30,0.3,48
+Pulmonologists,ND,26,0.2,49
+Pulmonologists,VT,21,0.2,50
+Pulmonologists,WY,13,0.1,51
+Pulmonologists,AK,9,0.1,52
+Pulmonologists,GU,6,0.1,53
+Pulmonologists,VI,1,0.0,54
+Endocrinologists,CA,747,10.3,1
+Endocrinologists,NY,713,9.8,2
+Endocrinologists,TX,527,7.3,3
+Endocrinologists,FL,465,6.4,4
+Endocrinologists,MA,374,5.2,5
+Endocrinologists,NJ,318,4.4,6
+Endocrinologists,PA,293,4.0,7
+Endocrinologists,OH,285,3.9,8
+Endocrinologists,IL,281,3.9,9
+Endocrinologists,NC,209,2.9,10
+Endocrinologists,GA,203,2.8,11
+Endocrinologists,MI,188,2.6,12
+Endocrinologists,MD,187,2.6,13
+Endocrinologists,VA,164,2.3,14
+Endocrinologists,CT,153,2.1,15
+Endocrinologists,MN,139,1.9,16
+Endocrinologists,WI,137,1.9,17
+Endocrinologists,MO,136,1.9,18
+Endocrinologists,IN,133,1.8,19
+Endocrinologists,WA,130,1.8,20
+Endocrinologists,AZ,116,1.6,21
+Endocrinologists,CO,111,1.5,22
+Endocrinologists,PR,111,1.5,23
+Endocrinologists,TN,103,1.4,24
+Endocrinologists,SC,80,1.1,25
+Endocrinologists,LA,71,1.0,26
+Endocrinologists,KY,69,1.0,27
+Endocrinologists,OR,67,0.9,28
+Endocrinologists,AL,61,0.8,29
+Endocrinologists,OK,53,0.7,30
+Endocrinologists,IA,50,0.7,31
+Endocrinologists,KS,50,0.7,32
+Endocrinologists,WV,50,0.7,33
+Endocrinologists,NV,46,0.6,34
+Endocrinologists,NE,45,0.6,35
+Endocrinologists,MS,42,0.6,36
+Endocrinologists,DC,39,0.5,37
+Endocrinologists,AR,37,0.5,38
+Endocrinologists,NH,36,0.5,39
+Endocrinologists,UT,32,0.4,40
+Endocrinologists,NM,31,0.4,41
+Endocrinologists,DE,25,0.3,42
+Endocrinologists,ME,25,0.3,43
+Endocrinologists,HI,23,0.3,44
+Endocrinologists,SD,19,0.3,45
+Endocrinologists,RI,17,0.2,46
+Endocrinologists,VT,16,0.2,47
+Endocrinologists,ID,13,0.2,48
+Endocrinologists,MT,13,0.2,49
+Endocrinologists,ND,9,0.1,50
+Endocrinologists,AK,5,0.1,51
+Endocrinologists,WY,4,0.1,52
+Endocrinologists,VI,2,0.0,53
+Endocrinologists,GU,1,0.0,54
+Rheumatologists,CA,622,11.2,1
+Rheumatologists,NY,426,7.7,2
+Rheumatologists,TX,403,7.3,3
+Rheumatologists,FL,368,6.6,4
+Rheumatologists,PA,262,4.7,5
+Rheumatologists,IL,227,4.1,6
+Rheumatologists,MA,211,3.8,7
+Rheumatologists,OH,209,3.8,8
+Rheumatologists,NJ,204,3.7,9
+Rheumatologists,NC,173,3.1,10
+Rheumatologists,GA,149,2.7,11
+Rheumatologists,MI,139,2.5,12
+Rheumatologists,MD,131,2.4,13
+Rheumatologists,WA,129,2.3,14
+Rheumatologists,VA,123,2.2,15
+Rheumatologists,MN,113,2.0,16
+Rheumatologists,CO,104,1.9,17
+Rheumatologists,TN,99,1.8,18
+Rheumatologists,WI,99,1.8,19
+Rheumatologists,IN,93,1.7,20
+Rheumatologists,MO,90,1.6,21
+Rheumatologists,SC,88,1.6,22
+Rheumatologists,AZ,83,1.5,23
+Rheumatologists,CT,83,1.5,24
+Rheumatologists,AL,74,1.3,25
+Rheumatologists,OR,66,1.2,26
+Rheumatologists,LA,65,1.2,27
+Rheumatologists,KY,64,1.2,28
+Rheumatologists,PR,60,1.1,29
+Rheumatologists,KS,51,0.9,30
+Rheumatologists,OK,43,0.8,31
+Rheumatologists,IA,42,0.8,32
+Rheumatologists,UT,39,0.7,33
+Rheumatologists,NH,36,0.7,34
+Rheumatologists,AR,33,0.6,35
+Rheumatologists,NE,30,0.5,36
+Rheumatologists,MS,29,0.5,37
+Rheumatologists,NV,29,0.5,38
+Rheumatologists,NM,27,0.5,39
+Rheumatologists,DC,24,0.4,40
+Rheumatologists,ID,24,0.4,41
+Rheumatologists,RI,23,0.4,42
+Rheumatologists,WV,23,0.4,43
+Rheumatologists,ME,21,0.4,44
+Rheumatologists,MT,20,0.4,45
+Rheumatologists,SD,18,0.3,46
+Rheumatologists,HI,16,0.3,47
+Rheumatologists,DE,14,0.3,48
+Rheumatologists,VT,14,0.3,49
+Rheumatologists,ND,9,0.2,50
+Rheumatologists,AK,8,0.1,51
+Rheumatologists,WY,5,0.1,52
+Rheumatologists,VI,2,0.0,53
+Rheumatologists,GU,1,0.0,54
+Nephrologists,CA,1090,10.8,1
+Nephrologists,TX,899,8.9,2
+Nephrologists,NY,734,7.3,3
+Nephrologists,FL,621,6.1,4
+Nephrologists,IL,452,4.5,5
+Nephrologists,PA,447,4.4,6
+Nephrologists,OH,357,3.5,7
+Nephrologists,NC,330,3.3,8
+Nephrologists,NJ,329,3.2,9
+Nephrologists,GA,321,3.2,10
+Nephrologists,MA,282,2.8,11
+Nephrologists,MI,254,2.5,12
+Nephrologists,AZ,241,2.4,13
+Nephrologists,IN,235,2.3,14
+Nephrologists,VA,229,2.3,15
+Nephrologists,MD,221,2.2,16
+Nephrologists,MN,211,2.1,17
+Nephrologists,WA,201,2.0,18
+Nephrologists,MO,175,1.7,19
+Nephrologists,AL,163,1.6,20
+Nephrologists,LA,162,1.6,21
+Nephrologists,TN,159,1.6,22
+Nephrologists,WI,149,1.5,23
+Nephrologists,CO,137,1.4,24
+Nephrologists,CT,128,1.3,25
+Nephrologists,SC,127,1.3,26
+Nephrologists,KY,123,1.2,27
+Nephrologists,PR,122,1.2,28
+Nephrologists,OK,103,1.0,29
+Nephrologists,IA,98,1.0,30
+Nephrologists,NV,98,1.0,31
+Nephrologists,OR,98,1.0,32
+Nephrologists,MS,88,0.9,33
+Nephrologists,AR,78,0.8,34
+Nephrologists,KS,75,0.7,35
+Nephrologists,UT,70,0.7,36
+Nephrologists,HI,64,0.6,37
+Nephrologists,DC,54,0.5,38
+Nephrologists,NM,50,0.5,39
+Nephrologists,WV,49,0.5,40
+Nephrologists,DE,47,0.5,41
+Nephrologists,ME,35,0.3,42
+Nephrologists,NE,33,0.3,43
+Nephrologists,ID,31,0.3,44
+Nephrologists,NH,28,0.3,45
+Nephrologists,MT,26,0.3,46
+Nephrologists,RI,23,0.2,47
+Nephrologists,AK,15,0.1,48
+Nephrologists,ND,14,0.1,49
+Nephrologists,SD,13,0.1,50
+Nephrologists,VT,13,0.1,51
+Nephrologists,GU,8,0.1,52
+Nephrologists,WY,8,0.1,53
+Nephrologists,MP,3,0.0,54
+Nephrologists,VI,3,0.0,55
+Vascular surgeons,CA,450,10.7,1
+Vascular surgeons,NY,322,7.7,2
+Vascular surgeons,FL,300,7.1,3
+Vascular surgeons,TX,277,6.6,4
+Vascular surgeons,PA,192,4.6,5
+Vascular surgeons,GA,163,3.9,6
+Vascular surgeons,OH,160,3.8,7
+Vascular surgeons,NJ,156,3.7,8
+Vascular surgeons,IL,138,3.3,9
+Vascular surgeons,MI,137,3.3,10
+Vascular surgeons,NC,129,3.1,11
+Vascular surgeons,MA,120,2.9,12
+Vascular surgeons,VA,102,2.4,13
+Vascular surgeons,MD,94,2.2,14
+Vascular surgeons,WA,93,2.2,15
+Vascular surgeons,AZ,87,2.1,16
+Vascular surgeons,SC,87,2.1,17
+Vascular surgeons,TN,87,2.1,18
+Vascular surgeons,CT,82,2.0,19
+Vascular surgeons,MO,82,2.0,20
+Vascular surgeons,MN,73,1.7,21
+Vascular surgeons,IN,71,1.7,22
+Vascular surgeons,CO,60,1.4,23
+Vascular surgeons,KY,56,1.3,24
+Vascular surgeons,WI,56,1.3,25
+Vascular surgeons,LA,52,1.2,26
+Vascular surgeons,OR,47,1.1,27
+Vascular surgeons,AL,45,1.1,28
+Vascular surgeons,NV,39,0.9,29
+Vascular surgeons,IA,36,0.9,30
+Vascular surgeons,ME,34,0.8,31
+Vascular surgeons,OK,34,0.8,32
+Vascular surgeons,NH,32,0.8,33
+Vascular surgeons,KS,31,0.7,34
+Vascular surgeons,MS,27,0.6,35
+Vascular surgeons,HI,26,0.6,36
+Vascular surgeons,DC,23,0.5,37
+Vascular surgeons,WV,23,0.5,38
+Vascular surgeons,ID,22,0.5,39
+Vascular surgeons,NM,20,0.5,40
+Vascular surgeons,AR,18,0.4,41
+Vascular surgeons,UT,18,0.4,42
+Vascular surgeons,NE,16,0.4,43
+Vascular surgeons,PR,16,0.4,44
+Vascular surgeons,DE,13,0.3,45
+Vascular surgeons,MT,11,0.3,46
+Vascular surgeons,AK,9,0.2,47
+Vascular surgeons,ND,9,0.2,48
+Vascular surgeons,SD,8,0.2,49
+Vascular surgeons,VT,7,0.2,50
+Vascular surgeons,RI,6,0.1,51
+Vascular surgeons,WY,3,0.1,52
+Vascular surgeons,VI,1,0.0,53
+Cardiothoracic surgeons,CA,399,9.7,1
+Cardiothoracic surgeons,FL,311,7.5,2
+Cardiothoracic surgeons,NY,311,7.5,3
+Cardiothoracic surgeons,TX,307,7.4,4
+Cardiothoracic surgeons,PA,219,5.3,5
+Cardiothoracic surgeons,OH,188,4.6,6
+Cardiothoracic surgeons,IL,144,3.5,7
+Cardiothoracic surgeons,MI,129,3.1,8
+Cardiothoracic surgeons,MA,128,3.1,9
+Cardiothoracic surgeons,GA,113,2.7,10
+Cardiothoracic surgeons,NJ,113,2.7,11
+Cardiothoracic surgeons,NC,108,2.6,12
+Cardiothoracic surgeons,IN,92,2.2,13
+Cardiothoracic surgeons,MO,90,2.2,14
+Cardiothoracic surgeons,TN,85,2.1,15
+Cardiothoracic surgeons,VA,85,2.1,16
+Cardiothoracic surgeons,MN,84,2.0,17
+Cardiothoracic surgeons,WA,83,2.0,18
+Cardiothoracic surgeons,AZ,81,2.0,19
+Cardiothoracic surgeons,KY,70,1.7,20
+Cardiothoracic surgeons,AL,64,1.6,21
+Cardiothoracic surgeons,WI,64,1.6,22
+Cardiothoracic surgeons,CO,62,1.5,23
+Cardiothoracic surgeons,MD,58,1.4,24
+Cardiothoracic surgeons,LA,55,1.3,25
+Cardiothoracic surgeons,SC,54,1.3,26
+Cardiothoracic surgeons,CT,52,1.3,27
+Cardiothoracic surgeons,OR,44,1.1,28
+Cardiothoracic surgeons,IA,42,1.0,29
+Cardiothoracic surgeons,AR,41,1.0,30
+Cardiothoracic surgeons,OK,39,0.9,31
+Cardiothoracic surgeons,KS,38,0.9,32
+Cardiothoracic surgeons,WV,35,0.8,33
+Cardiothoracic surgeons,UT,32,0.8,34
+Cardiothoracic surgeons,DC,31,0.8,35
+Cardiothoracic surgeons,MS,31,0.8,36
+Cardiothoracic surgeons,NV,26,0.6,37
+Cardiothoracic surgeons,ND,25,0.6,38
+Cardiothoracic surgeons,NE,24,0.6,39
+Cardiothoracic surgeons,DE,21,0.5,40
+Cardiothoracic surgeons,ID,21,0.5,41
+Cardiothoracic surgeons,NH,21,0.5,42
+Cardiothoracic surgeons,MT,19,0.5,43
+Cardiothoracic surgeons,NM,15,0.4,44
+Cardiothoracic surgeons,ME,14,0.3,45
+Cardiothoracic surgeons,PR,13,0.3,46
+Cardiothoracic surgeons,RI,13,0.3,47
+Cardiothoracic surgeons,HI,11,0.3,48
+Cardiothoracic surgeons,SD,8,0.2,49
+Cardiothoracic surgeons,VT,6,0.1,50
+Cardiothoracic surgeons,AK,5,0.1,51
+Cardiothoracic surgeons,WY,4,0.1,52
+Infectious disease physicians,CA,733,10.1,1
+Infectious disease physicians,NY,620,8.5,2
+Infectious disease physicians,FL,537,7.4,3
+Infectious disease physicians,TX,460,6.3,4
+Infectious disease physicians,PA,339,4.7,5
+Infectious disease physicians,MA,299,4.1,6
+Infectious disease physicians,IL,281,3.9,7
+Infectious disease physicians,NJ,272,3.7,8
+Infectious disease physicians,OH,268,3.7,9
+Infectious disease physicians,NC,235,3.2,10
+Infectious disease physicians,MI,216,3.0,11
+Infectious disease physicians,GA,204,2.8,12
+Infectious disease physicians,WA,178,2.4,13
+Infectious disease physicians,MD,176,2.4,14
+Infectious disease physicians,VA,156,2.1,15
+Infectious disease physicians,MN,150,2.1,16
+Infectious disease physicians,IN,140,1.9,17
+Infectious disease physicians,MO,136,1.9,18
+Infectious disease physicians,TN,136,1.9,19
+Infectious disease physicians,CO,134,1.8,20
+Infectious disease physicians,WI,132,1.8,21
+Infectious disease physicians,AZ,131,1.8,22
+Infectious disease physicians,CT,130,1.8,23
+Infectious disease physicians,AL,94,1.3,24
+Infectious disease physicians,PR,82,1.1,25
+Infectious disease physicians,OR,79,1.1,26
+Infectious disease physicians,SC,78,1.1,27
+Infectious disease physicians,KY,77,1.1,28
+Infectious disease physicians,LA,74,1.0,29
+Infectious disease physicians,IA,64,0.9,30
+Infectious disease physicians,KS,53,0.7,31
+Infectious disease physicians,NE,53,0.7,32
+Infectious disease physicians,NV,48,0.7,33
+Infectious disease physicians,UT,48,0.7,34
+Infectious disease physicians,DC,47,0.6,35
+Infectious disease physicians,RI,40,0.5,36
+Infectious disease physicians,AR,39,0.5,37
+Infectious disease physicians,MS,35,0.5,38
+Infectious disease physicians,NH,34,0.5,39
+Infectious disease physicians,WV,33,0.5,40
+Infectious disease physicians,DE,30,0.4,41
+Infectious disease physicians,OK,30,0.4,42
+Infectious disease physicians,HI,25,0.3,43
+Infectious disease physicians,ME,25,0.3,44
+Infectious disease physicians,NM,23,0.3,45
+Infectious disease physicians,ID,21,0.3,46
+Infectious disease physicians,MT,21,0.3,47
+Infectious disease physicians,ND,17,0.2,48
+Infectious disease physicians,SD,17,0.2,49
+Infectious disease physicians,VT,14,0.2,50
+Infectious disease physicians,AK,9,0.1,51
+Infectious disease physicians,WY,6,0.1,52
+Infectious disease physicians,GU,1,0.0,53
+Infectious disease physicians,VI,1,0.0,54
+Allergists,CA,442,12.3,1
+Allergists,NY,299,8.3,2
+Allergists,TX,294,8.1,3
+Allergists,FL,196,5.4,4
+Allergists,IL,154,4.3,5
+Allergists,NJ,148,4.1,6
+Allergists,MA,146,4.0,7
+Allergists,OH,133,3.7,8
+Allergists,MI,130,3.6,9
+Allergists,PA,121,3.4,10
+Allergists,NC,113,3.1,11
+Allergists,GA,105,2.9,12
+Allergists,MD,100,2.8,13
+Allergists,VA,99,2.7,14
+Allergists,IN,77,2.1,15
+Allergists,MN,70,1.9,16
+Allergists,WI,67,1.9,17
+Allergists,CO,66,1.8,18
+Allergists,AZ,64,1.8,19
+Allergists,WA,63,1.7,20
+Allergists,TN,60,1.7,21
+Allergists,MO,59,1.6,22
+Allergists,LA,52,1.4,23
+Allergists,SC,46,1.3,24
+Allergists,CT,45,1.2,25
+Allergists,OR,34,0.9,26
+Allergists,KY,32,0.9,27
+Allergists,IA,31,0.9,28
+Allergists,UT,31,0.9,29
+Allergists,AL,28,0.8,30
+Allergists,AR,28,0.8,31
+Allergists,KS,27,0.7,32
+Allergists,MS,27,0.7,33
+Allergists,OK,23,0.6,34
+Allergists,PR,20,0.6,35
+Allergists,NE,17,0.5,36
+Allergists,DC,16,0.4,37
+Allergists,DE,16,0.4,38
+Allergists,HI,15,0.4,39
+Allergists,ID,13,0.4,40
+Allergists,NM,13,0.4,41
+Allergists,NV,13,0.4,42
+Allergists,NH,12,0.3,43
+Allergists,AK,10,0.3,44
+Allergists,ME,10,0.3,45
+Allergists,RI,10,0.3,46
+Allergists,SD,9,0.2,47
+Allergists,WV,9,0.2,48
+Allergists,MT,8,0.2,49
+Allergists,ND,3,0.1,50
+Allergists,VT,2,0.1,51
+Allergists,VI,1,0.0,52
+Allergists,WY,1,0.0,53
+Pain management physicians,FL,492,10.6,1
+Pain management physicians,CA,465,10.0,2
+Pain management physicians,TX,446,9.6,3
+Pain management physicians,NY,283,6.1,4
+Pain management physicians,NJ,196,4.2,5
+Pain management physicians,GA,176,3.8,6
+Pain management physicians,IL,164,3.5,7
+Pain management physicians,OH,153,3.3,8
+Pain management physicians,PA,148,3.2,9
+Pain management physicians,AZ,128,2.8,10
+Pain management physicians,MI,120,2.6,11
+Pain management physicians,NC,112,2.4,12
+Pain management physicians,IN,111,2.4,13
+Pain management physicians,MD,109,2.3,14
+Pain management physicians,LA,88,1.9,15
+Pain management physicians,MO,88,1.9,16
+Pain management physicians,VA,88,1.9,17
+Pain management physicians,KY,84,1.8,18
+Pain management physicians,WI,82,1.8,19
+Pain management physicians,MN,77,1.7,20
+Pain management physicians,NV,76,1.6,21
+Pain management physicians,WA,76,1.6,22
+Pain management physicians,TN,70,1.5,23
+Pain management physicians,AL,57,1.2,24
+Pain management physicians,AR,53,1.1,25
+Pain management physicians,MA,53,1.1,26
+Pain management physicians,OK,52,1.1,27
+Pain management physicians,SC,52,1.1,28
+Pain management physicians,CO,51,1.1,29
+Pain management physicians,CT,50,1.1,30
+Pain management physicians,UT,45,1.0,31
+Pain management physicians,KS,42,0.9,32
+Pain management physicians,MS,36,0.8,33
+Pain management physicians,OR,36,0.8,34
+Pain management physicians,ID,29,0.6,35
+Pain management physicians,NE,28,0.6,36
+Pain management physicians,DE,27,0.6,37
+Pain management physicians,IA,26,0.6,38
+Pain management physicians,WV,25,0.5,39
+Pain management physicians,NM,23,0.5,40
+Pain management physicians,PR,23,0.5,41
+Pain management physicians,NH,18,0.4,42
+Pain management physicians,HI,16,0.3,43
+Pain management physicians,AK,10,0.2,44
+Pain management physicians,MT,10,0.2,45
+Pain management physicians,ND,10,0.2,46
+Pain management physicians,DC,7,0.2,47
+Pain management physicians,ME,7,0.2,48
+Pain management physicians,SD,7,0.2,49
+Pain management physicians,RI,6,0.1,50
+Pain management physicians,VT,5,0.1,51
+Pain management physicians,WY,5,0.1,52
+Pain management physicians,GU,2,0.0,53
+Pain management physicians,VI,2,0.0,54
+Physiatrists (PM&R),CA,954,10.2,1
+Physiatrists (PM&R),NY,822,8.8,2
+Physiatrists (PM&R),TX,642,6.9,3
+Physiatrists (PM&R),FL,590,6.3,4
+Physiatrists (PM&R),PA,509,5.4,5
+Physiatrists (PM&R),NJ,437,4.7,6
+Physiatrists (PM&R),IL,407,4.3,7
+Physiatrists (PM&R),MI,381,4.1,8
+Physiatrists (PM&R),OH,331,3.5,9
+Physiatrists (PM&R),NC,258,2.8,10
+Physiatrists (PM&R),GA,243,2.6,11
+Physiatrists (PM&R),MA,230,2.5,12
+Physiatrists (PM&R),CO,220,2.4,13
+Physiatrists (PM&R),MD,220,2.4,14
+Physiatrists (PM&R),MN,220,2.4,15
+Physiatrists (PM&R),VA,217,2.3,16
+Physiatrists (PM&R),WA,216,2.3,17
+Physiatrists (PM&R),WI,175,1.9,18
+Physiatrists (PM&R),AZ,160,1.7,19
+Physiatrists (PM&R),PR,160,1.7,20
+Physiatrists (PM&R),IN,154,1.6,21
+Physiatrists (PM&R),MO,135,1.4,22
+Physiatrists (PM&R),TN,134,1.4,23
+Physiatrists (PM&R),CT,127,1.4,24
+Physiatrists (PM&R),UT,120,1.3,25
+Physiatrists (PM&R),SC,117,1.2,26
+Physiatrists (PM&R),LA,106,1.1,27
+Physiatrists (PM&R),AL,92,1.0,28
+Physiatrists (PM&R),KY,90,1.0,29
+Physiatrists (PM&R),OR,86,0.9,30
+Physiatrists (PM&R),NV,83,0.9,31
+Physiatrists (PM&R),IA,59,0.6,32
+Physiatrists (PM&R),KS,57,0.6,33
+Physiatrists (PM&R),OK,55,0.6,34
+Physiatrists (PM&R),ID,52,0.6,35
+Physiatrists (PM&R),AR,47,0.5,36
+Physiatrists (PM&R),ME,44,0.5,37
+Physiatrists (PM&R),NH,44,0.5,38
+Physiatrists (PM&R),DC,42,0.4,39
+Physiatrists (PM&R),DE,42,0.4,40
+Physiatrists (PM&R),NE,42,0.4,41
+Physiatrists (PM&R),NM,31,0.3,42
+Physiatrists (PM&R),HI,30,0.3,43
+Physiatrists (PM&R),WV,29,0.3,44
+Physiatrists (PM&R),MS,28,0.3,45
+Physiatrists (PM&R),MT,26,0.3,46
+Physiatrists (PM&R),SD,22,0.2,47
+Physiatrists (PM&R),RI,21,0.2,48
+Physiatrists (PM&R),AK,17,0.2,49
+Physiatrists (PM&R),ND,14,0.1,50
+Physiatrists (PM&R),VT,13,0.1,51
+Physiatrists (PM&R),WY,8,0.1,52
+Physiatrists (PM&R),VI,1,0.0,53
+Podiatrists,CA,1789,11.1,1
+Podiatrists,NY,1512,9.4,2
+Podiatrists,FL,1255,7.8,3
+Podiatrists,TX,1022,6.3,4
+Podiatrists,NJ,962,6.0,5
+Podiatrists,PA,916,5.7,6
+Podiatrists,IL,846,5.2,7
+Podiatrists,OH,693,4.3,8
+Podiatrists,MI,584,3.6,9
+Podiatrists,AZ,415,2.6,10
+Podiatrists,GA,381,2.4,11
+Podiatrists,MD,370,2.3,12
+Podiatrists,NC,343,2.1,13
+Podiatrists,IN,333,2.1,14
+Podiatrists,VA,324,2.0,15
+Podiatrists,MA,321,2.0,16
+Podiatrists,WA,292,1.8,17
+Podiatrists,WI,245,1.5,18
+Podiatrists,CT,233,1.4,19
+Podiatrists,TN,233,1.4,20
+Podiatrists,MN,218,1.4,21
+Podiatrists,CO,217,1.3,22
+Podiatrists,IA,200,1.2,23
+Podiatrists,MO,192,1.2,24
+Podiatrists,OR,180,1.1,25
+Podiatrists,SC,160,1.0,26
+Podiatrists,KY,154,1.0,27
+Podiatrists,UT,150,0.9,28
+Podiatrists,LA,148,0.9,29
+Podiatrists,AL,137,0.8,30
+Podiatrists,OK,124,0.8,31
+Podiatrists,NV,112,0.7,32
+Podiatrists,NM,102,0.6,33
+Podiatrists,KS,91,0.6,34
+Podiatrists,ID,72,0.4,35
+Podiatrists,DE,70,0.4,36
+Podiatrists,AR,68,0.4,37
+Podiatrists,WV,68,0.4,38
+Podiatrists,ME,67,0.4,39
+Podiatrists,NE,64,0.4,40
+Podiatrists,MS,52,0.3,41
+Podiatrists,NH,52,0.3,42
+Podiatrists,MT,50,0.3,43
+Podiatrists,PR,47,0.3,44
+Podiatrists,RI,47,0.3,45
+Podiatrists,DC,45,0.3,46
+Podiatrists,HI,41,0.3,47
+Podiatrists,SD,35,0.2,48
+Podiatrists,ND,27,0.2,49
+Podiatrists,AK,24,0.1,50
+Podiatrists,VT,21,0.1,51
+Podiatrists,WY,17,0.1,52
+Podiatrists,GU,7,0.0,53
+Podiatrists,VI,3,0.0,54
+Podiatrists,MP,1,0.0,55
+Radiation oncologists,CA,556,10.3,1
+Radiation oncologists,FL,398,7.4,2
+Radiation oncologists,TX,360,6.7,3
+Radiation oncologists,NY,329,6.1,4
+Radiation oncologists,PA,281,5.2,5
+Radiation oncologists,OH,226,4.2,6
+Radiation oncologists,IL,223,4.1,7
+Radiation oncologists,NC,189,3.5,8
+Radiation oncologists,MA,186,3.5,9
+Radiation oncologists,NJ,171,3.2,10
+Radiation oncologists,MI,166,3.1,11
+Radiation oncologists,GA,159,3.0,12
+Radiation oncologists,MN,133,2.5,13
+Radiation oncologists,WA,132,2.5,14
+Radiation oncologists,AZ,128,2.4,15
+Radiation oncologists,WI,124,2.3,16
+Radiation oncologists,IN,113,2.1,17
+Radiation oncologists,VA,113,2.1,18
+Radiation oncologists,OR,95,1.8,19
+Radiation oncologists,CO,91,1.7,20
+Radiation oncologists,MO,83,1.5,21
+Radiation oncologists,TN,83,1.5,22
+Radiation oncologists,MD,74,1.4,23
+Radiation oncologists,KY,71,1.3,24
+Radiation oncologists,SC,69,1.3,25
+Radiation oncologists,AL,66,1.2,26
+Radiation oncologists,CT,64,1.2,27
+Radiation oncologists,LA,56,1.0,28
+Radiation oncologists,KS,55,1.0,29
+Radiation oncologists,IA,49,0.9,30
+Radiation oncologists,UT,47,0.9,31
+Radiation oncologists,OK,42,0.8,32
+Radiation oncologists,AR,41,0.8,33
+Radiation oncologists,DC,37,0.7,34
+Radiation oncologists,NV,37,0.7,35
+Radiation oncologists,WV,33,0.6,36
+Radiation oncologists,ID,26,0.5,37
+Radiation oncologists,MS,26,0.5,38
+Radiation oncologists,NE,26,0.5,39
+Radiation oncologists,HI,25,0.5,40
+Radiation oncologists,NM,24,0.4,41
+Radiation oncologists,NH,23,0.4,42
+Radiation oncologists,ME,20,0.4,43
+Radiation oncologists,MT,20,0.4,44
+Radiation oncologists,RI,20,0.4,45
+Radiation oncologists,ND,17,0.3,46
+Radiation oncologists,PR,17,0.3,47
+Radiation oncologists,SD,16,0.3,48
+Radiation oncologists,AK,14,0.3,49
+Radiation oncologists,DE,11,0.2,50
+Radiation oncologists,VT,11,0.2,51
+Radiation oncologists,WY,9,0.2,52
+Radiation oncologists,GU,1,0.0,53

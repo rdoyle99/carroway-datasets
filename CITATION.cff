@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these datasets, cite Carroway Research and link the corresponding study URL on https://carrowayresearch.com."
+title: "Carroway Research: Open Study & Benchmark Datasets"
+type: dataset
+authors:
+  - name: "Carroway Research"
+    website: "https://carrowayresearch.com"
+date-released: "2026-12-16"
+url: "https://carrowayresearch.com/data"
+repository-code: "https://github.com/rdoyle99/carroway-datasets"
+license: CC-BY-4.0

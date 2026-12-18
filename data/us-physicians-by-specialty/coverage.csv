@@ -1,0 +1,20 @@
+measure,value,note
+lines in the file,3388628,"one line per clinician, enrollment, group and address"
+clinicians in the file,1627468,distinct NPIs
+clinicians with two or more primary specialties,9519,different enrollments list different primary specialties
+clinicians with an MD or DO credential,703381,"on at least one line, across every specialty"
+clinicians with no credential on any line,322733,the credential field is blank
+primary specialty strings,99,distinct values that start with a letter; 7 lines carry a blank or numeric value
+lines in the 30 specialty groups,1233588,
+clinicians summed over the 30 groups,488428,a clinician in two or three groups counts once in each
+distinct clinicians in the 30 groups,487391,
+clinicians in two or more of the 30 groups,1032,
+clinicians in exactly two of the 30 groups,1027,
+clinicians in three of the 30 groups,5,
+clinicians in four or more of the 30 groups,0,
+lines outside the 50 states and DC,11780,"they stay in every count; values: PR 10225, GU 714, VI 596, MP 231, AS 13, PW 1"
+clinicians whose lines differ on gender,0,across the whole file
+clinicians whose lines differ on graduation year,0,across the whole file
+clinicians whose lines differ on telehealth flag,1,across the whole file
+clinicians whose lines differ on credential,8,across the whole file
+clinicians whose lines differ on Medicare assignment,3,across the whole file

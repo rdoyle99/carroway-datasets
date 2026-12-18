@@ -1,0 +1,16 @@
+service,type,states_what_it_takes,no_minimum_audience,free_start,flat_or_no_fee,any_email_platform,brings_or_pitches_sponsors,states_sponsor_base_size,states_money_or_outcome,criteria_met,ai_answers_naming,price_as_published,source
+Book a Sponsor,outreach service,1,1,1,1,1,1,1,0,7,16,"$1 card check for 200 emails, then $49/mo (1,500 emails) or $99/mo (3,000)",https://bookasponsor.com/pricing
+SponsorGap,sponsor database with managed outreach,1,1,1,1,1,1,1,0,7,59,"$39, $89 or $199/mo; managed outreach $999/mo plus 10%, or $2,999/mo",https://sponsorgap.com/pricing
+SponsorLeads,sponsor database,1,1,1,1,1,0,1,0,6,11,"$97/mo, $970/yr or $997 one time",https://getsponsorleads.com/
+Sponsy,sponsorship manager,1,1,1,1,1,0,0,1,6,20,"$0/mo with 5 booked slots, then $5 a booked slot; Pro from $49/mo",https://getsponsy.com/pricing
+Hecto,marketplace,1,1,1,0,1,1,0,0,5,39,0 pounds/mo; 5% fee on successful transactions plus Stripe charges,https://www.hecto.io/pricing
+Passionfroot,storefront and brand network,1,1,1,0,1,1,0,0,5,65,"$0; 15% on deals it matches, a 2% fee the brand covers",https://www.passionfroot.me/creator-pricing
+Sponsorships.ai,marketplace,1,1,0,1,1,1,0,0,5,6,"from $49/mo, or $294/yr billed yearly; 0% commission",https://sponsorships.ai/
+SponsorCal,booking page,1,1,1,0,1,0,0,0,4,6,no subscription; 5% of each booking,https://sponsorcal.com/
+Who Sponsors Stuff,sponsor database,0,1,1,0,1,0,1,0,4,34,free plan; Sales Pro price on request,https://site.whosponsorsstuff.com/
+beehiiv Ad Network,ad network,0,1,0,0,0,1,0,1,3,71,"needs a paid plan (Lite $49/mo with yearly billing at 1,000 subscribers); its cut is not stated",https://www.beehiiv.com/ad-network
+BuySellAds,ad sales team,0,1,0,0,1,1,0,0,3,23,not published; apply,https://www.buysellads.com/publishers
+Kit,ad network,1,1,0,0,0,1,0,0,3,27,"23.5% of ad revenue; paid plan needed (Creator $33/mo billed yearly at 1,000 subscribers)",https://help.kit.com/en/articles/8532157-monetizing-your-emails-with-kit-newsletter-sponsorships
+Paved,marketplace and ad network,0,0,1,0,1,1,0,0,3,88,free account; its cut is not stated,https://www.paved.com/publishers
+Wellput,pay-per-click network,0,0,0,0,1,1,0,0,2,30,"no publisher fee stated; US newsletters with 10,000+ subscribers",https://www.wellput.io/publishers/
+Appeared.in,sponsor database,0,0,0,0,1,0,0,0,1,8,not published; book a demo,https://www.appeared.in/

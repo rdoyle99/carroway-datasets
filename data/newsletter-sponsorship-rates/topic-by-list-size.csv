@@ -1,0 +1,13 @@
+topic,list_size,newsletters,main_slot_median_usd,per_1000_subscribers_median_usd
+Marketing,"Under 20,000",9,249,58.14
+Marketing,"20,000 or more",12,2350,48.85
+Business,"Under 20,000",16,250,30.69
+Business,"20,000 or more",15,1000,21.98
+Tech,"Under 20,000",12,250,47.54
+Tech,"20,000 or more",13,1875,15.00
+AI,"Under 20,000",10,200,24.04
+AI,"20,000 or more",28,500,11.93
+Other topics,"Under 20,000",78,250,45.68
+Other topics,"20,000 or more",52,548,12.40
+Topic not recorded,"Under 20,000",25,260,71.50
+Topic not recorded,"20,000 or more",32,500,10.10
